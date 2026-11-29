@@ -150,6 +150,7 @@ Tip: Follow step-by-step, don’t rush 🚶‍♂️
 * [ResumeInvited](https://resumeinvited.com/) – Free browser resume builder with local drafts and PDF or Word export, no signup required
 * [CookLLM](https://cookllm.com/en/jobs/match) – New AI jobs and hiring posts, scored against your resume
 * [Aethel](https://aethel.pro/practice) – Free AI interview practice for developers, no account
+* [CareerBldr](https://careerbldr.com) – AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial
 * Resume Builders
 * Interview Preparation
 * Coding Challenges
