@@ -131,6 +131,7 @@ Tip: Follow step-by-step, don’t rush 🚶‍♂️
 * System Design Primer
 * [Free For Dev](https://github.com/ripienaar/free-for-dev)
 * [CS Video Cources](https://github.com/Developer-Y/cs-video-courses)
+* [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
 
 ---
 
