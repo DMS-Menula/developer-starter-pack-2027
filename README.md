@@ -167,6 +167,7 @@ Perfect for:
 - [Scene AI](https://sceneai.art/) – Explore AI-assisted visual and scene creation.
 - [Design Skills](https://www.typeui.sh/design-skills) – Design guidance and skills for AI-assisted development.
 - [Sleek Design](https://sleek.design/) – Find visual design references for creating more polished interfaces.
+- [Plainsay](https://plainsay.app/) – MIT-licensed native macOS menu bar dictation app for Apple silicon running local WhisperKit and NVIDIA Parakeet TDT v3 speech-to-text into any editor or terminal.
 
 ---
 
