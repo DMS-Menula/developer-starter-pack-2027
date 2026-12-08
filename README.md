@@ -1,162 +1,308 @@
 ![Developer Starter Pack 2027](assets/dev-2027s.png)
 
-
-# 🚀 Developer Starter Pack 2027 
+# 🚀 Developer Starter Pack 2027
 
 Everything a developer needs in 2027.
- 
+
 Free tools • AI resources • Roadmaps • Project ideas • Platforms
 
 > ⚡ Beginner-friendly • Student-approved • Updated regularly
- 
+
 ---
- 
+
 ## 📌 What is this?
 
-This repository is a **curated collection of the best tools, resources, and platforms** every developer should know in 2026.
+This repository is a **curated collection of useful tools, resources, and platforms** every developer should know in 2027.
 
 No installation. No setup. Just **high-quality links and guidance**.
 
 Perfect for:
 
-* 👨‍🎓 Students
-* 👶 Beginners
-* 👨‍💻 Self-taught developers
-* 🚀 Anyone starting development in 2026
+- 👨‍🎓 Students
+- 👶 Beginners
+- 👨‍💻 Self-taught developers
+- 🚀 Anyone starting their development journey
 
 ---
 
 ## 🧑‍💻 Developer Paths
 
-* Frontend Developer
-* Backend Developer
-* Full Stack Developer
-* Mobile App Developer
-* UI / UX Designer
-* AI / Automation Developer
+- Frontend Developer
+- Backend Developer
+- Full Stack Developer
+- Mobile App Developer
+- UI / UX Designer
+- AI / Automation Developer
 
 ---
 
 ## 🛠️ Must-Have Developer Tools
 
-* [BestJSON](https://bestjson.com/) – Free browser-based tools to format, validate, repair, compare, query, and convert JSON locally without uploading input.
-* [AppScreen](https://appscreen.pro/) – Free browser tool for making App Store and Google Play screenshots for your mobile app, no sign-up needed.
-* [HTTP Status Codes](https://bestlatestapps.com/tools/http-status-codes/) – Free reference for every HTTP status code from 100 to 599, with common causes and how to fix each one.
-* [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Free browser-local inspection of saved AI API responses and SSE errors, separating authentication, quota and rate-limit failures without API calls.
-* [NoCert](https://nocert.io/) – Track TLS certificates on public endpoints and internal services, with alerts before they expire.
-* VS Code – Code editor
-* Git & GitHub – Version control
-* Postman – API testing
-* Figma – UI / UX design
-* Chrome DevTools – Debugging
+- [BestJSON](https://bestjson.com/) – Free browser-based tools to format, validate, repair, compare, query, and convert JSON locally.
+- [AppScreen](https://appscreen.pro/) – Create App Store and Google Play screenshots for mobile applications.
+- [HTTP Status Codes](https://bestlatestapps.com/tools/http-status-codes/) – Reference guide covering HTTP status codes, common causes, and solutions.
+- [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Inspect saved AI API responses and diagnose common API and streaming errors locally.
+- [NoCert](https://nocert.io/) – Monitor TLS certificates and receive alerts before they expire.
+- [VS Code](https://code.visualstudio.com/) – Lightweight and extensible source-code editor.
+- [Git](https://git-scm.com/) – Distributed version control system for tracking code changes.
+- [GitHub](https://github.com/) – Host repositories, collaborate, and contribute to open-source projects.
+- [Postman](https://www.postman.com/) – Build, test, and document APIs.
+- [Figma](https://www.figma.com/) – Collaborative interface design and prototyping platform.
+- [Chrome DevTools](https://developer.chrome.com/docs/devtools/) – Inspect, debug, and optimize web applications.
+- [Portless](https://port1355.dev/) – Give local development servers stable, named URLs instead of remembering port numbers.
+- [NoSignups](https://nosignups.net/) – Discover browser-based tools that can be used without creating accounts.
 
 ---
 
-## ⚡ Best VS Code Extensions
+## 🎨 UI Component Libraries & Frameworks
 
-* Prettier – Code formatter
-* ESLint – Code quality
-* Live Server – Local development
-* GitLens – Git superpowers
-* Error Lens – Instant error visibility
+- [shadcn/ui](https://ui.shadcn.com/) – Beautiful, accessible, customizable React components that you can copy into your projects.
+- [Material Design 3](https://m3.material.io/) – Google's design system, guidelines, and resources for building consistent interfaces.
+- [Bootstrap](https://getbootstrap.com/) – Popular CSS framework with responsive layouts and ready-made components.
+- [Ant Design](https://ant.design/) – Enterprise-level React component library with a comprehensive design system.
+- [Quasar](https://quasar.dev/) – Vue.js framework for building responsive web, mobile, and desktop applications.
+- [Material UI](https://mui.com/material-ui/) – React component library implementing Google's Material Design principles.
+- [React Native Paper](https://callstack.github.io/react-native-paper/) – Material Design component library for React Native applications.
+- [Wiggle UI](https://wigggle-ui.vercel.app/) – Collection of animated UI components for modern web interfaces.
+- [Materialize CSS](https://materializecss.com/) – Responsive frontend framework based on Material Design.
+- [Tailwind CSS](https://tailwindcss.com/) – Utility-first CSS framework for rapidly building custom interfaces.
+- [Island CN](https://islandcn.dev/) – Browse reusable UI components and interface building blocks.
+- [Watermelon UI](https://ui.watermelon.sh/) – Open-source collection of animated React components, blocks, dashboards, and templates.
+- [Bag UI Pro](https://bagui.pro/) – UI component and design resource library for building modern interfaces.
+- [React Bits](https://reactbits.dev/) – Collection of creative, animated React components and effects.
+- [Aceternity UI](https://ui.aceternity.com/) – Modern animated React and Tailwind CSS components.
+- [Magic UI](https://magicui.design/) – Animated components and interactive effects for React and Tailwind projects.
+- [Animate UI](https://animate-ui.com/) – Customizable animated React components for modern applications.
+- [Motion Primitives](https://motion-primitives.com/) – Reusable motion components and animation patterns for React.
+- [Cult UI](https://cult-ui.com/) – Collection of creative, customizable components for modern web development.
+- [Affect UI](https://affectui.com/) – Browse interactive UI components and interface elements.
 
 ---
 
-## 🌍 Free Hosting Platforms
+## 🖼️ UI Inspiration & Design Galleries
 
-* GitHub Pages – Static sites
-* Vercel – Frontend apps
-* Surge.sh - Frontend apps
-* Netlify – JAMstack projects
-* Render – Full-stack hosting
-* Firebase – Backend + hosting
-* [Shipvela](https://shipvela.com/) – React/Vite and static hosting; free Hobby: 3 projects, 20 publishes/month
-* [deed.page](https://deed.page/) – Static hosting from one API request or an AI agent's MCP call; free plan: 25 sites, 25 MB each, no signup
+- [Navbar Gallery](https://www.navbar.gallery/) – Explore creative navigation bar designs and inspiration.
+- [Footer Design](https://www.footer.design/) – Discover website footer designs and layout ideas.
+- [CTA Gallery](https://www.cta.gallery/) – Collection of call-to-action sections and button design inspiration.
+- [Retro Styles](https://styles.refero.design/) – Explore retro-inspired interface styles and visual design references.
+- [Scroll Tide](https://www.scrolltide.co/) – Curated collection of scroll-driven website templates, prompts, and interactive design ideas.
+- [Sleek Design](https://sleek.design/) – Discover modern website designs and creative interface inspiration.
+- [Motion Sites](https://motionsites.ai/) – Explore websites with creative motion, transitions, and interactive animations.
+- [Libraries.dev](https://libraries.dev/) – Discover useful libraries and resources for software development.
+- [21st.dev](https://21st.dev/) – Discover and use community-created UI components for modern web applications.
+- [UI Faces](https://uifaces.co/) – Find avatar and profile image resources for interface mockups.
+- [Background Patterns](https://patterncraft.store/) – Explore decorative backgrounds and patterns for website designs.
+
+---
+
+## ✨ Animation & Motion Libraries
+
+- [AOS Animation](https://michalsnik.github.io/aos/) – Animate elements when they enter the viewport while scrolling.
+- [GSAP](https://gsap.com/) – Powerful JavaScript animation library for creating advanced web animations.
+- [Motion](https://motion.dev/) – Animation library for React and JavaScript interfaces.
+- [Animate UI](https://animate-ui.com/) – Ready-to-use animated React components.
+- [Generative Loaders](https://generativeloaders.com/) – Explore creative, generative loading animations and loader designs.
+- [Sakuga VFX](https://sakuga-vfx.vercel.app/gallery/) – Anime-inspired interactive UI effects and animated controls.
+- [UI Sound Effects](https://uisfx.com/) – Discover sound effects that can add audio feedback to user interfaces.
+- [Scroll Tide](https://www.scrolltide.co/) – Find scroll-based animation ideas and interactive website templates.
+
+---
+
+## 🧩 Design Assets & Generators
+
+- [Google Fonts](https://fonts.google.com/) – Free font library with hundreds of font families for web and graphic design.
+- [3D Icons](https://3dicons.co/) – Collection of 3D icons for websites, applications, and creative projects.
+- [MakeEmoji](https://makeemoji.com/) – Create custom animated emoji and GIF-style graphics.
+- [iPhone Mockup Generator](https://contentcore.xyz/) – Generate iPhone-style mockup images for showcasing mobile applications.
+- [Background Patterns](https://patterncraft.store/) – Find decorative patterns and backgrounds for your designs.
+- [UI Faces](https://uifaces.co/) – Find avatar images for user profiles and interface prototypes.
+- [Aura Gradients](https://auragradients.vercel.app/) – Explore colorful aura and gradient backgrounds.
+- [Edge Aura](https://edge-aura-x.vercel.app/) – Create and explore glowing aura-style visual effects.
+- [Scene AI](https://sceneai.art/) – Explore AI-powered scene and visual creation tools.
+- [Design Skills](https://www.typeui.sh/design-skills) – Explore design skills and guidance for AI-assisted interface creation.
+- [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
+
+---
+
+## 📧 Forms, Email & Integrations
+
+- [React Email](https://react.email/) – Build responsive HTML emails using React components.
+- [Web3Forms](https://web3forms.com/) – Add working contact forms to websites without building your own backend.
+- [Email MD](https://github.com/unmta/emailmd) – Create and work with email templates using Markdown.
+- [Capture Tweet](https://cmt.itsvg.in/) – Convert tweets into attractive visual cards for sharing and displaying.
+- [SweetAlert2](https://sweetalert2.github.io/) – Create beautiful, customizable popup alerts and confirmation dialogs.
+- [Better Toast](https://goey-toast.vercel.app/) – Add modern toast notifications and feedback messages to web applications.
+- [NoSignups](https://nosignups.net/) – Discover useful online utilities without unnecessary registration.
+
+---
+
+## 🎬 Video & Media Tools
+
+- [Video.js](https://videojs.org/) – Open-source HTML5 video player framework with customizable playback controls.
+- [iPhone Mockup Generator](https://contentcore.xyz/) – Create device mockups to present mobile app screenshots.
+- [UI Sound Effects](https://uisfx.com/) – Find sound effects for interactive applications and multimedia experiences.
+- [MakeEmoji](https://makeemoji.com/) – Generate animated emoji and GIF graphics.
+
+---
+
+## 🖥️ GitHub Profile & README Tools
+
+- [Skill Icons](https://github.com/tandpfun/skill-icons) – Display programming languages, frameworks, and development tools as icons in your GitHub README.
+- [Readme Typing SVG](https://readme-typing-svg.herokuapp.com/demo/) – Generate animated typing text for GitHub profile READMEs.
+- [Neofetch-style Profile Card](https://profile-forge-mauve.vercel.app/terminal) – Generate a live terminal-inspired GitHub profile card with your avatar, bio, statistics, and languages.
+- [Capture Tweet](https://cmt.itsvg.in/) – Turn tweets into visual cards for embedding in projects and documentation.
 
 ---
 
 ## 🤖 AI Tools for Developers (HOT 🔥)
 
-* ChatGPT – Coding & explanations
-* GitHub Copilot – AI pair programmer
-* Claude – Long-form reasoning
-* Perplexity – Research assistant
-* Codeium – Free AI autocomplete
-* Gemini - Powerful AI ( Recommended For Image Generating )
-* GetYouTubeTranscript – YouTube video transcripts for AI summaries and notes
-* [Kite](https://kite.new) – Design tool your AI agents share with your team: Claude, ChatGPT, Cursor or Codex draw editable UI layers via a hosted MCP server, then copy any frame as HTML, React or Tailwind. Free plan.
-* [Scalekit](https://www.scalekit.com) – AI agent integrations platform and MCP gateway: lets the agents you build call tools in Gmail, Slack, GitHub and 1,100+ other apps on behalf of each user. Free plan.
+- [ChatGPT](https://chatgpt.com/) – AI assistant for coding, debugging, explanations, and brainstorming.
+- [GitHub Copilot](https://github.com/features/copilot) – AI coding assistant integrated into development environments.
+- [Claude](https://claude.ai/) – AI assistant for programming, reasoning, and working with complex code.
+- [Perplexity](https://www.perplexity.ai/) – AI-powered research and answer engine.
+- [Gemini](https://gemini.google.com/) – Google's AI assistant for coding, research, and creative tasks.
+- [Windsurf](https://windsurf.com/) – AI-powered coding environment for building software.
+- [Kite](https://kite.new/) – Collaborative design tool that lets AI coding agents create editable interface designs.
+- [Scalekit](https://www.scalekit.com/) – Platform for authentication and integrating applications with AI agents and external services.
+- [Scene AI](https://sceneai.art/) – Explore AI-assisted visual and scene creation.
+- [Design Skills](https://www.typeui.sh/design-skills) – Design guidance and skills for AI-assisted development.
+- [Sleek Design](https://sleek.design/) – Find visual design references for creating more polished interfaces.
+
+---
+
+## ⚙️ Developer Productivity & Utilities
+
+- [Planning Poker](https://planning-poker-agile.web.app/) – Online Planning Poker tool for Agile teams to estimate tasks and user stories collaboratively.
+- [Auto Typer](https://readme-typing-svg.herokuapp.com/demo/) – Generate animated typing text for developer profile pages and READMEs.
+- [Portless](https://port1355.dev/) – Simplify local development by using named URLs instead of port numbers.
+- [BestJSON](https://bestjson.com/) – Format, validate, compare, and convert JSON data directly in your browser.
+- [HTTP Status Codes](https://bestlatestapps.com/tools/http-status-codes/) – Quickly understand HTTP response codes and troubleshooting steps.
+- [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Inspect stored API responses and troubleshoot common errors.
+- [NoCert](https://nocert.io/) – Monitor SSL/TLS certificate expiration dates.
+- [NoSignups](https://nosignups.net/) – Find useful no-registration online tools.
+
+---
+
+## 📚 Libraries & Developer Resources
+
+- [Animate UI](https://animate-ui.com/) – Animated React component library.
+- [Magic UI](https://magicui.design/) – Reusable animated interface components.
+- [React Bits](https://reactbits.dev/) – Creative React components and animation effects.
+- [Aceternity UI](https://ui.aceternity.com/) – Modern components for creating visually impressive web interfaces.
+- [Motion Primitives](https://motion-primitives.com/) – Reusable motion-based components.
+- [Cult UI](https://cult-ui.com/) – Collection of customizable UI building blocks.
+- [Affect UI](https://affectui.com/) – Browse modern UI components and interface elements.
+- [Libraries.dev](https://libraries.dev/) – Discover libraries and development resources.
+
+---
+
+## 🌍 Free Hosting Platforms
+
+- [GitHub Pages](https://pages.github.com/) – Host static websites directly from GitHub repositories.
+- [Vercel](https://vercel.com/) – Deploy frontend applications and full-stack web projects.
+- [Surge.sh](https://surge.sh/) – Simple publishing platform for static websites.
+- [Netlify](https://www.netlify.com/) – Deploy websites and web applications with continuous deployment.
+- [Render](https://render.com/) – Host web services, APIs, databases, and applications.
+- [Firebase](https://firebase.google.com/) – Google's application development platform with hosting and backend services.
+- [Shipvela](https://shipvela.com/) – React/Vite and static hosting platform with a free Hobby plan.
+- [deed.page](https://deed.page/) – Publish static websites through a simple API or AI-agent workflow.
 
 ---
 
 ## 🧠 Learning Platforms
 
-* freeCodeCamp
-* MDN Web Docs
-* W3Schools
-* Coursera
-* Udemy
-* Alison
+- [freeCodeCamp](https://www.freecodecamp.org/) – Free interactive programming courses and certifications.
+- [MDN Web Docs](https://developer.mozilla.org/) – Comprehensive documentation for HTML, CSS, JavaScript, and web technologies.
+- [W3Schools](https://www.w3schools.com/) – Beginner-friendly programming tutorials and references.
+- [Coursera](https://www.coursera.org/) – Online courses and professional learning programs.
+- [Udemy](https://www.udemy.com/) – Online courses covering programming, design, and technology.
+- [Alison](https://alison.com/) – Free online courses across technology and professional subjects.
+- [Google Cloud Skills Boost](https://www.cloudskillsboost.google/) – Hands-on Google Cloud training and technical learning paths.
+- [GeeksforGeeks](https://www.geeksforgeeks.org/) – Programming tutorials, computer science concepts, and interview preparation.
+- [LeetCode](https://leetcode.com/) – Practice programming problems and improve problem-solving skills.
+- [HackerRank](https://www.hackerrank.com/) – Develop programming skills through coding challenges and assessments.
+- [TryHackMe](https://tryhackme.com/) – Learn cybersecurity through guided, hands-on educational labs.
+- [Hack The Box](https://www.hackthebox.com/) – Practice cybersecurity skills through authorized training environments.
+- [CTFlearn](https://ctflearn.com/) – Learn cybersecurity concepts through capture-the-flag challenges.
+
+---
+
+## 🔐 Cybersecurity & Ethical Hacking
+
+- [TryHackMe](https://tryhackme.com/) – Beginner-friendly cybersecurity learning paths and interactive labs.
+- [Hack The Box](https://www.hackthebox.com/) – Practical cybersecurity education and authorized security challenges.
+- [CTFlearn](https://ctflearn.com/) – Capture-the-flag exercises for learning security concepts.
+- [Google Cloud Skills Boost](https://www.cloudskillsboost.google/) – Learn cloud technologies and security-related concepts through guided labs.
+
+> 🔒 Always practice on systems you own or have explicit permission to test.
 
 ---
 
 ## 🧭 Developer Roadmaps
 
-* Frontend Roadmap
-* Backend Roadmap
-* Full Stack Roadmap
-* DevOps Roadmap
-* Mobile Development Roadmap
+- Frontend Roadmap
+- Backend Roadmap
+- Full Stack Roadmap
+- DevOps Roadmap
+- Mobile Development Roadmap
+- Cybersecurity Roadmap
+- AI / Machine Learning Roadmap
 
-Tip: Follow step-by-step, don’t rush 🚶‍♂️
+Tip: Follow step-by-step, don't rush 🚶‍♂️
 
 ---
 
 ## 🧪 Beginner Project Ideas
 
-* Personal Portfolio Website
-* To-Do App
-* URL Shortener
-* Weather App
-* Simple Ecommerce UI
-* Chat Application
-* Simple AI Chat Application Using Gemini API
+- Personal Portfolio Website
+- To-Do App
+- URL Shortener
+- Weather App
+- Simple Ecommerce UI
+- Chat Application
+- Simple AI Chat Application Using Gemini API
+- Expense Tracker
+- Markdown Editor
+- GitHub Profile Generator
+- Password Generator
+- URL Status Checker
+- Movie Search Application
+- API Documentation Website
 
 ---
 
 ## 📂 Recommended GitHub Repositories
 
-* Awesome Lists
-* Free Programming Books
-* Public APIs
-* System Design Primer
-* [Free For Dev](https://github.com/ripienaar/free-for-dev)
-* [CS Video Cources](https://github.com/Developer-Y/cs-video-courses)
-* [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
+- [Awesome Lists](https://github.com/sindresorhus/awesome) – Curated lists of awesome resources and tools.
+- [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) – Collection of free programming books and learning materials.
+- [Public APIs](https://github.com/public-apis/public-apis) – Directory of public APIs for development projects.
+- [System Design Primer](https://github.com/donnemartin/system-design-primer) – Learn how to design large-scale systems.
+- [Free For Dev](https://github.com/ripienaar/free-for-dev) – List of software and services with useful free tiers.
+- [CS Video Courses](https://github.com/Developer-Y/cs-video-courses) – Collection of computer science video courses.
+- [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) – Collection of resources for discovering free LLM API options.
 
 ---
 
-## 🎓 Recommended Youtube Channels
+## 🎓 Recommended YouTube Channels
 
-* Javascript Mastery
-* GreatStack
-* freecodecamp
-* Codesistency
-
+- [JavaScript Mastery](https://www.youtube.com/@javascriptmastery) – Modern web development tutorials and projects.
+- [GreatStack](https://www.youtube.com/@GreatStackDev) – Web development tutorials and practical projects.
+- [freeCodeCamp](https://www.youtube.com/@freecodecamp) – Long-form programming courses and tutorials.
+- [Codesistency](https://www.youtube.com/@codesistency) – Web development tutorials and creative projects.
 
 ---
 
 ## 💼 Resume & Career Resources
 
-* [JobEmerge](https://www.jobemerge.work/) – Job-fit analysis, 19-language resume translation, and Markdown resume editing
-* [ResumeInvited](https://resumeinvited.com/) – Free browser resume builder with local drafts and PDF or Word export, no signup required
-* [CookLLM](https://cookllm.com/en/jobs/match) – New AI jobs and hiring posts, scored against your resume
-* [Aethel](https://aethel.pro/practice) – Free AI interview practice for developers, no account
-* [CareerBldr](https://careerbldr.com) – AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial
-* Resume Builders
-* Interview Preparation
-* Coding Challenges
-* Open Source Contribution Guides
+- [JobEmerge](https://www.jobemerge.work/) – Job-fit analysis, multilingual resume translation, and Markdown resume editing.
+- [ResumeInvited](https://resumeinvited.com/) – Browser-based resume builder with PDF and Word export.
+- [CookLLM](https://cookllm.com/en/jobs/match) – Discover AI-related jobs and compare opportunities with your resume.
+- [Aethel](https://aethel.pro/practice) – AI-powered interview practice for developers.
+- [CareerBldr](https://careerbldr.com/) – Resume and cover letter builder that tailors applications to job descriptions.
+- [Resume Builders](https://www.google.com/search?q=free+resume+builders) – Find tools for creating professional resumes.
+- [Interview Preparation](https://www.google.com/search?q=developer+interview+preparation) – Resources for preparing for technical interviews.
+- [Coding Challenges](https://www.google.com/search?q=programming+coding+challenges) – Find programming challenges to improve problem-solving skills.
+- [Open Source Contribution Guides](https://opensource.guide/how-to-contribute/) – Learn how to contribute to open-source projects.
 
 ---
 
@@ -164,9 +310,11 @@ Tip: Follow step-by-step, don’t rush 🚶‍♂️
 
 If this repository helps you:
 
-* ⭐ Star this repo
-* 🍴 Fork it
-* 🔁 Share it with friends
+- ⭐ Star this repo
+- 🍴 Fork it
+- 🔁 Share it with friends
+- 💡 Suggest useful resources
+- 🤝 Contribute new tools
 
 ---
 
@@ -174,9 +322,12 @@ If this repository helps you:
 
 Want to improve this pack?
 
-* Fork the repo
-* Add useful resources
-* Open a pull request
+- Fork the repo
+- Add useful resources
+- Include a short description
+- Make sure the link works
+- Place the resource in the correct category
+- Open a pull request
 
 All contributions are welcome 💙
 
@@ -186,4 +337,4 @@ All contributions are welcome 💙
 
 Made **for students, by a student**.
 
-Let’s grow together in 2026 🚀
+Let's grow together in 2027 🚀
