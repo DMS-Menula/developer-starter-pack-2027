@@ -168,6 +168,7 @@ Perfect for:
 - [Design Skills](https://www.typeui.sh/design-skills) – Design guidance and skills for AI-assisted development.
 - [Sleek Design](https://sleek.design/) – Find visual design references for creating more polished interfaces.
 - [Plainsay](https://plainsay.app/) – MIT-licensed native macOS menu bar dictation app for Apple silicon running local WhisperKit and NVIDIA Parakeet TDT v3 speech-to-text into any editor or terminal.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) – MIT-licensed MCP server and Ed25519 API (`https://api-docs.imbawallet.com/agent`) for AI agents to issue prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards.
 
 ---
 
