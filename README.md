@@ -43,6 +43,7 @@ Perfect for:
 - [HTTP Status Codes](https://bestlatestapps.com/tools/http-status-codes/) – Reference guide covering HTTP status codes, common causes, and solutions.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Inspect saved AI API responses and diagnose common API and streaming errors locally.
 - [NoCert](https://nocert.io/) – Monitor TLS certificates and receive alerts before they expire.
+- [LogBrew](https://logbrew.co/) – Error monitoring that links each error to its logs and trace, with a generous free tier and an MCP server for AI agents.
 - [VS Code](https://code.visualstudio.com/) – Lightweight and extensible source-code editor.
 - [Git](https://git-scm.com/) – Distributed version control system for tracking code changes.
 - [GitHub](https://github.com/) – Host repositories, collaborate, and contribute to open-source projects.
