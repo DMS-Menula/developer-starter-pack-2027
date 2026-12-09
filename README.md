@@ -183,6 +183,7 @@ Perfect for:
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Inspect stored API responses and troubleshoot common errors.
 - [NoCert](https://nocert.io/) – Monitor SSL/TLS certificate expiration dates.
 - [NoSignups](https://nosignups.net/) – Find useful no-registration online tools.
+- [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools for developers and everyday tasks, including JSON, regex, encoding, image, PDF and AI tools. Most tools run on your device and need no signup.
 
 ---
 
