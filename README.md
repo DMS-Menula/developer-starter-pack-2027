@@ -145,6 +145,7 @@ Perfect for:
 - [UI Sound Effects](https://uisfx.com/) – Find sound effects for interactive applications and multimedia experiences.
 - [MakeEmoji](https://makeemoji.com/) – Generate animated emoji and GIF graphics.
 - [ClipReap](https://freeaiclipper.com/) – Browser-based free AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free video/day up to 15 min, no sign-up), plus open-source [MIT FFmpeg 9:16 scripts](https://github.com/xxrenzhe/ai-video-clipper-benchmark).
+- [Vidmoat](https://vidmoat.com/) – Hosted AI video editor with a REST API and remote MCP server: describe edits in plain English, review them on a multi-track timeline, and render. Free test API keys; live keys on the paid Studio plan. [Developer docs](https://developer.vidmoat.com/developer).
 
 ---
 
