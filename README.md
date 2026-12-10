@@ -143,6 +143,7 @@ Perfect for:
 - [iPhone Mockup Generator](https://contentcore.xyz/) – Create device mockups to present mobile app screenshots.
 - [UI Sound Effects](https://uisfx.com/) – Find sound effects for interactive applications and multimedia experiences.
 - [MakeEmoji](https://makeemoji.com/) – Generate animated emoji and GIF graphics.
+- [ClipReap](https://freeaiclipper.com/) – Browser-based free AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free video/day up to 15 min, no sign-up), plus open-source [MIT FFmpeg 9:16 scripts](https://github.com/xxrenzhe/ai-video-clipper-benchmark).
 
 ---
 
