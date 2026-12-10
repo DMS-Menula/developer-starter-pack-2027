@@ -133,6 +133,7 @@ Perfect for:
 - [Capture Tweet](https://cmt.itsvg.in/) – Convert tweets into attractive visual cards for sharing and displaying.
 - [SweetAlert2](https://sweetalert2.github.io/) – Create beautiful, customizable popup alerts and confirmation dialogs.
 - [Better Toast](https://goey-toast.vercel.app/) – Add modern toast notifications and feedback messages to web applications.
+- [AllRatesToday Widget](https://allratestoday.com/widget/) – Add a currency converter to a website with plain HTML, React, Vue, or Astro, without an API key.
 - [NoSignups](https://nosignups.net/) – Discover useful online utilities without unnecessary registration.
 
 ---
