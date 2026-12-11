@@ -122,6 +122,7 @@ Perfect for:
 - [Scene AI](https://sceneai.art/) – Explore AI-powered scene and visual creation tools.
 - [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) – Free browser AI image generator: one image per browser every 30 days with no signup, plus local MP4 trimming in the same workspace.
 - [Design Skills](https://www.typeui.sh/design-skills) – Explore design skills and guidance for AI-assisted interface creation.
+- [FrameSprite](https://www.framesprite.com/) – Free browser sprite sheet slicer/packer, 2D tilemap builder, and pixel/sprite animation toolkit, plus 30 free AI sprite generation credits.
 - [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
 
 ---
