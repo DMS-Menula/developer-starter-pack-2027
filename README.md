@@ -187,6 +187,7 @@ Perfect for:
 - [NoCert](https://nocert.io/) – Monitor SSL/TLS certificate expiration dates.
 - [NoSignups](https://nosignups.net/) – Find useful no-registration online tools.
 - [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools for developers and everyday tasks, including JSON, regex, encoding, image, PDF and AI tools. Most tools run on your device and need no signup.
+- [cv.cm](https://cv.cm/en/) – Cloud clipboard that shares text, images or files through one short link (no account; deleted after 10 views or 24 hours), plus 300+ free browser tools for developers such as JSON, regex, Base64, JWT, diff, cron, chmod and hash.
 
 ---
 
