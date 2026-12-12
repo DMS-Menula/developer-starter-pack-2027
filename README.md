@@ -123,6 +123,7 @@ Perfect for:
 - [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) – Free browser AI image generator: one image per browser every 30 days with no signup, plus local MP4 trimming in the same workspace.
 - [Design Skills](https://www.typeui.sh/design-skills) – Explore design skills and guidance for AI-assisted interface creation.
 - [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
+- [cv.cm PNG to SVG](https://cv.cm/en/png-to-svg/) – Trace a PNG, JPG, WebP or GIF into an SVG vector in the browser, with logo, detailed, smooth or black-and-white modes, 2 to 64 colours and background removal. Nothing is uploaded.
 
 ---
 
