@@ -150,6 +150,8 @@ Perfect for:
 - [ClipReap](https://freeaiclipper.com/) – Browser-based free AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free video/day up to 15 min, no sign-up), plus open-source [MIT FFmpeg 9:16 scripts](https://github.com/xxrenzhe/ai-video-clipper-benchmark).
 - [Vidmoat](https://vidmoat.com/) – Hosted AI video editor with a REST API and remote MCP server: describe edits in plain English, review them on a multi-track timeline, and render. Free test API keys; live keys on the paid Studio plan. [Developer docs](https://developer.vidmoat.com/developer).
 
+- [VideoTranslator.org](https://videotranslator.org/) – AI video subtitle translator and voice dubbing workbench supporting videos up to 120 minutes / 2 GB across 31 languages, with side-by-side bilingual subtitle editing, SRT/VTT/TXT export, burned-in/soft-muxed MP4 rendering, and pay-as-you-go credit packs (starting at $2) plus free browser-side FFmpeg.wasm media converters and an [AI SRT Translator](https://videotranslator.org/tools/srt-translator) (50 cues no sign-up / 500 with free account).
+
 ---
 
 ## 🖥️ GitHub Profile & README Tools
