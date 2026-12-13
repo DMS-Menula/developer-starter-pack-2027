@@ -138,6 +138,7 @@ Perfect for:
 - [Better Toast](https://goey-toast.vercel.app/) – Add modern toast notifications and feedback messages to web applications.
 - [AllRatesToday Widget](https://allratestoday.com/widget/) – Add a currency converter to a website with plain HTML, React, Vue, or Astro, without an API key.
 - [NoSignups](https://nosignups.net/) – Discover useful online utilities without unnecessary registration.
+- [TrustCaptcha widget](https://docs.trustcomponent.com/captcha/widget/javascript/) – Add bot protection to HTML forms with a custom element and verify the token on the server.
 
 ---
 
