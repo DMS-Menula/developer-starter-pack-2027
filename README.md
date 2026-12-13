@@ -152,6 +152,7 @@ Perfect for:
 - [Vidmoat](https://vidmoat.com/) – Hosted AI video editor with a REST API and remote MCP server: describe edits in plain English, review them on a multi-track timeline, and render. Free test API keys; live keys on the paid Studio plan. [Developer docs](https://developer.vidmoat.com/developer).
 
 - [VideoTranslator.org](https://videotranslator.org/) – AI video subtitle translator and voice dubbing workbench supporting videos up to 120 minutes / 2 GB across 31 languages, with side-by-side bilingual subtitle editing, SRT/VTT/TXT export, burned-in/soft-muxed MP4 rendering, and pay-as-you-go credit packs (starting at $2) plus free browser-side FFmpeg.wasm media converters and an [AI SRT Translator](https://videotranslator.org/tools/srt-translator) (50 cues no sign-up / 500 with free account).
+- [LocalFileKit](https://www.getlocalfilekit.com) – Free in-browser media converters: compress video, convert MOV/MKV/WebM to MP4, extract audio to MP3, turn clips into GIFs, plus image (WebP/AVIF) and PDF tools. Files are processed on your device and never uploaded; no sign-up.
 
 ---
 
