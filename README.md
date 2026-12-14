@@ -181,6 +181,7 @@ Perfect for:
 - [Sleek Design](https://sleek.design/) – Find visual design references for creating more polished interfaces.
 - [Plainsay](https://plainsay.app/) – MIT-licensed native macOS menu bar dictation app for Apple silicon running local WhisperKit and NVIDIA Parakeet TDT v3 speech-to-text into any editor or terminal.
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) – MIT-licensed MCP server and Ed25519 API (`https://api-docs.imbawallet.com/agent`) for AI agents to issue prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards.
+- [Health Vietnam MCP & Skills](https://github.com/healthvietnam/healthvietnam.com) – CC BY 4.0 open 15-language health library with 5 installable `SKILL.md` agent skills, a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 JSON APIs, and 41 free browser-private clinical calculators.
 
 ---
 
