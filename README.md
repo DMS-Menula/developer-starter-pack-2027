@@ -181,6 +181,7 @@ Perfect for:
 - [Sleek Design](https://sleek.design/) – Find visual design references for creating more polished interfaces.
 - [Plainsay](https://plainsay.app/) – MIT-licensed native macOS menu bar dictation app for Apple silicon running local WhisperKit and NVIDIA Parakeet TDT v3 speech-to-text into any editor or terminal.
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) – MIT-licensed MCP server and Ed25519 API (`https://api-docs.imbawallet.com/agent`) for AI agents to issue prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) – Open-source (Apache-2.0) persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes, with OKR DAG task routing, cross-model diff reviews, and iOS/Web owner approval.
 
 ---
 
