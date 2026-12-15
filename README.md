@@ -125,6 +125,7 @@ Perfect for:
 - [FrameSprite](https://www.framesprite.com/) – Free browser sprite sheet slicer/packer, 2D tilemap builder, and pixel/sprite animation toolkit, plus 30 free AI sprite generation credits.
 - [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
 - [cv.cm PNG to SVG](https://cv.cm/en/png-to-svg/) – Trace a PNG, JPG, WebP or GIF into an SVG vector in the browser, with logo, detailed, smooth or black-and-white modes, 2 to 64 colours and background removal. Nothing is uploaded.
+- [WarpImage Image Warper](https://warpimage.com/image-warper) – Free browser-based WebGL image warper with 15 Photoshop-style warp presets (arc, arch, wave, fisheye, bulge), perspective tilt, and a draggable bicubic mesh. Runs locally with transparent PNG export.
 
 ---
 
@@ -182,6 +183,7 @@ Perfect for:
 - [Plainsay](https://plainsay.app/) – MIT-licensed native macOS menu bar dictation app for Apple silicon running local WhisperKit and NVIDIA Parakeet TDT v3 speech-to-text into any editor or terminal.
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) – MIT-licensed MCP server and Ed25519 API (`https://api-docs.imbawallet.com/agent`) for AI agents to issue prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards.
 - [Health Vietnam MCP & Skills](https://github.com/healthvietnam/healthvietnam.com) – CC BY 4.0 open 15-language health library with 5 installable `SKILL.md` agent skills, a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 JSON APIs, and 41 free browser-private clinical calculators.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) – Open-source (Apache-2.0) persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes, with OKR DAG task routing, cross-model diff reviews, and iOS/Web owner approval.
 
 ---
 
@@ -198,6 +200,7 @@ Perfect for:
 - [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools for developers and everyday tasks, including JSON, regex, encoding, image, PDF and AI tools. Most tools run on your device and need no signup.
 - [cv.cm](https://cv.cm/en/) – Cloud clipboard that shares text, images or files through one short link (no account; deleted after 10 views or 24 hours), plus 300+ free browser tools for developers such as JSON, regex, Base64, JWT, diff, cron, chmod and hash.
 - [AutoCat Dev Tools](https://autocatsol.com/dev/) – 32 free browser-only utilities for developers — JSON formatter, regex tester, JWT decoder, Base64 and URL encoder, cron parser, CSV to JSON, SQL formatter, UUID and SHA hash, Unix timestamp, text diff, PDF merge and Markdown preview. No account, nothing uploaded.
+- [QuorumProof Compare Two Lists](https://quorumproof.com/tools/compare-two-lists/) - Free browser-only utility to diff two lists, find duplicates, and inspect unique items with zero account or file upload.
 
 ---
 
@@ -242,6 +245,7 @@ Perfect for:
 - [TryHackMe](https://tryhackme.com/) – Learn cybersecurity through guided, hands-on educational labs.
 - [Hack The Box](https://www.hackthebox.com/) – Practice cybersecurity skills through authorized training environments.
 - [CTFlearn](https://ctflearn.com/) – Learn cybersecurity concepts through capture-the-flag challenges.
+- [AIDAN](https://aidan.agentcat.app/?lang=en) – Free AI practice, course books, and a 30-question level check across 15 practical tracks covering prompt design, workflow automation, and agent operations.
 
 ---
 
