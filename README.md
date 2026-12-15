@@ -125,6 +125,7 @@ Perfect for:
 - [FrameSprite](https://www.framesprite.com/) – Free browser sprite sheet slicer/packer, 2D tilemap builder, and pixel/sprite animation toolkit, plus 30 free AI sprite generation credits.
 - [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
 - [cv.cm PNG to SVG](https://cv.cm/en/png-to-svg/) – Trace a PNG, JPG, WebP or GIF into an SVG vector in the browser, with logo, detailed, smooth or black-and-white modes, 2 to 64 colours and background removal. Nothing is uploaded.
+- [WarpImage Image Warper](https://warpimage.com/image-warper) – Free browser-based WebGL image warper with 15 Photoshop-style warp presets (arc, arch, wave, fisheye, bulge), perspective tilt, and a draggable bicubic mesh. Runs locally with transparent PNG export.
 
 ---
 
