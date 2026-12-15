@@ -140,6 +140,7 @@ Perfect for:
 - [AllRatesToday Widget](https://allratestoday.com/widget/) – Add a currency converter to a website with plain HTML, React, Vue, or Astro, without an API key.
 - [NoSignups](https://nosignups.net/) – Discover useful online utilities without unnecessary registration.
 - [TrustCaptcha widget](https://docs.trustcomponent.com/captcha/widget/javascript/) – Add bot protection to HTML forms with a custom element and verify the token on the server.
+- [SeedTopic](https://seedtopic.com/en/features/reddit-marketing-api) – Self-serve Reddit marketing workflow and OpenAPI 3.1 REST API (`/api/client/v1`) with subreddit rule pre-checks, scheduled posting, logged-out visibility verification, and webhooks (includes free brand diagnosis).
 
 ---
 
