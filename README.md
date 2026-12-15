@@ -50,6 +50,7 @@ Perfect for:
 - [Postman](https://www.postman.com/) – Build, test, and document APIs.
 - [Figma](https://www.figma.com/) – Collaborative interface design and prototyping platform.
 - [Chrome DevTools](https://developer.chrome.com/docs/devtools/) – Inspect, debug, and optimize web applications.
+- [Chrome Secret Menus](https://github.com/sparkyrider/chrome-secret-menus) – Guide to Chrome's hidden chrome:// pages and which ones help with debugging.
 - [Portless](https://port1355.dev/) – Give local development servers stable, named URLs instead of remembering port numbers.
 - [NoSignups](https://nosignups.net/) – Discover browser-based tools that can be used without creating accounts.
 
