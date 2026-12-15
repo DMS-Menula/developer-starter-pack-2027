@@ -3,7 +3,7 @@ name: DMS-Menula Repository Assistant
 on:
   issues:
     types: [opened, reopened]
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize, ready_for_review]
 
 permissions:
@@ -56,34 +56,56 @@ jobs:
             async function findBotComment(issueNumber) {
               const comments = await github.paginate(
                 github.rest.issues.listComments,
-                { owner, repo, issue_number: issueNumber, per_page: 100 }
+                {
+                  owner,
+                  repo,
+                  issue_number: issueNumber,
+                  per_page: 100
+                }
               );
 
               return comments.find(comment => {
                 const body = comment.body || '';
-                return comment.user?.login === 'github-actions[bot]' && body.includes(botMarker);
+                return (
+                  comment.user?.login === 'github-actions[bot]' &&
+                  body.includes(botMarker)
+                );
               }) || null;
             }
 
             async function upsertBotComment(issueNumber, body) {
               const existing = await findBotComment(issueNumber);
 
-              if (existing) {
-                await github.rest.issues.updateComment({
-                  owner,
-                  repo,
-                  comment_id: existing.id,
-                  body: `${botMarker}\n${body}`
-                });
-                core.info(`Updated repo assistant comment on #${issueNumber}`);
-              } else {
-                await github.rest.issues.createComment({
-                  owner,
-                  repo,
-                  issue_number: issueNumber,
-                  body: `${botMarker}\n${body}`
-                });
-                core.info(`Created repo assistant comment on #${issueNumber}`);
+              try {
+                if (existing) {
+                  await github.rest.issues.updateComment({
+                    owner,
+                    repo,
+                    comment_id: existing.id,
+                    body: `${botMarker}\n${body}`
+                  });
+
+                  core.info(`Updated repository assistant comment on #${issueNumber}`);
+                } else {
+                  await github.rest.issues.createComment({
+                    owner,
+                    repo,
+                    issue_number: issueNumber,
+                    body: `${botMarker}\n${body}`
+                  });
+
+                  core.info(`Created repository assistant comment on #${issueNumber}`);
+                }
+              } catch (error) {
+                if (error.status === 403) {
+                  core.warning(
+                    `Unable to comment on PR #${issueNumber}: the fork pull-request token ` +
+                    'does not have write permission. The workflow will continue safely.'
+                  );
+                  return;
+                }
+
+                throw error;
               }
             }
 
@@ -114,7 +136,9 @@ jobs:
               });
 
               const issueTitle = clean(issue.title, 180);
-              const issueBody = clean(issue.body, 900) || 'No issue description was provided.';
+              const issueBody =
+                clean(issue.body, 900) ||
+                'No issue description was provided.';
 
               const comment = [
                 '## 🚀 DMS-MENULA // ISSUE RECEIVED',
@@ -132,7 +156,7 @@ jobs:
                 '- Label applied: `needs-review`',
                 '- Status: Awaiting maintainer review',
                 '',
-                'Please include reproduction steps, screenshots, logs, or expected vs. actual behavior if helpful.',
+                'Please include reproduction steps, screenshots, logs, or expected vs. actual behavior.',
                 '',
                 '---',
                 '_Automated message from DMS-Menula Repository Assistant 🤖_'
@@ -142,7 +166,7 @@ jobs:
                 owner,
                 repo,
                 issue_number: issue.number,
-                body: comment
+                body: `${botMarker}\n${comment}`
               });
 
               core.info(`Acknowledged issue #${issue.number}`);
@@ -150,11 +174,19 @@ jobs:
 
             async function handlePullRequest() {
               const pr = context.payload.pull_request;
-              if (!pr) throw new Error('Pull request data is missing.');
+
+              if (!pr) {
+                throw new Error('Pull request data is missing.');
+              }
 
               const files = await github.paginate(
                 github.rest.pulls.listFiles,
-                { owner, repo, pull_number: pr.number, per_page: 100 }
+                {
+                  owner,
+                  repo,
+                  pull_number: pr.number,
+                  per_page: 100
+                }
               );
 
               const summary = [
@@ -197,13 +229,16 @@ jobs:
             }
 
             try {
-              if (eventName === 'issues' && ['opened', 'reopened'].includes(action)) {
+              if (
+                eventName === 'issues' &&
+                ['opened', 'reopened'].includes(action)
+              ) {
                 await handleIssue();
                 return;
               }
 
               if (
-                eventName === 'pull_request_target' &&
+                eventName === 'pull_request' &&
                 ['opened', 'reopened', 'synchronize', 'ready_for_review'].includes(action)
               ) {
                 await handlePullRequest();
