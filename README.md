@@ -197,6 +197,7 @@ Perfect for:
 - [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools for developers and everyday tasks, including JSON, regex, encoding, image, PDF and AI tools. Most tools run on your device and need no signup.
 - [cv.cm](https://cv.cm/en/) – Cloud clipboard that shares text, images or files through one short link (no account; deleted after 10 views or 24 hours), plus 300+ free browser tools for developers such as JSON, regex, Base64, JWT, diff, cron, chmod and hash.
 - [AutoCat Dev Tools](https://autocatsol.com/dev/) – 32 free browser-only utilities for developers — JSON formatter, regex tester, JWT decoder, Base64 and URL encoder, cron parser, CSV to JSON, SQL formatter, UUID and SHA hash, Unix timestamp, text diff, PDF merge and Markdown preview. No account, nothing uploaded.
+- [12happy Website Down Checker](https://www.12hpy.com/tools/website-down-checker) – Checks whether a site is down for everyone or just you by requesting it from New York, Amsterdam and Tel Aviv, with status code and response time per location; free, no sign-up.
 
 ---
 
