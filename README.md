@@ -301,6 +301,7 @@ Tip: Follow step-by-step, don't rush 🚶‍♂️
 
 - [Awesome Lists](https://github.com/sindresorhus/awesome) – Curated lists of awesome resources and tools.
 - [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) – Collection of free programming books and learning materials.
+- [Developer Toolkit A–Z](https://github.com/uniqueopensource/developerfieldbook) – Compare free and paid developer tools and follow starter paths for Python, web apps, games, and deployment.
 - [Public APIs](https://github.com/public-apis/public-apis) – Directory of public APIs for development projects.
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) – Learn how to design large-scale systems.
 - [Free For Dev](https://github.com/ripienaar/free-for-dev) – List of software and services with useful free tiers.
