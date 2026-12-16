@@ -135,6 +135,7 @@ Perfect for:
 - [React Email](https://react.email/) – Build responsive HTML emails using React components.
 - [Web3Forms](https://web3forms.com/) – Add working contact forms to websites without building your own backend.
 - [Email MD](https://github.com/unmta/emailmd) – Create and work with email templates using Markdown.
+- [FairValid](https://fairvalid.com/en/help/api) – Check supplied email addresses through a web workspace or API; account required, with 300 monthly free credits shared with FairMatch before paid additional use.
 - [Capture Tweet](https://cmt.itsvg.in/) – Convert tweets into attractive visual cards for sharing and displaying.
 - [SweetAlert2](https://sweetalert2.github.io/) – Create beautiful, customizable popup alerts and confirmation dialogs.
 - [Better Toast](https://goey-toast.vercel.app/) – Add modern toast notifications and feedback messages to web applications.
