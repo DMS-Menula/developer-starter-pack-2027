@@ -206,6 +206,7 @@ Perfect for:
 - [AutoCat Dev Tools](https://autocatsol.com/dev/) – 32 free browser-only utilities for developers — JSON formatter, regex tester, JWT decoder, Base64 and URL encoder, cron parser, CSV to JSON, SQL formatter, UUID and SHA hash, Unix timestamp, text diff, PDF merge and Markdown preview. No account, nothing uploaded.
 - [12happy Website Down Checker](https://www.12hpy.com/tools/website-down-checker) – Checks whether a site is down for everyone or just you by requesting it from New York, Amsterdam and Tel Aviv, with status code and response time per location; free, no sign-up.
 - [QuorumProof Compare Two Lists](https://quorumproof.com/tools/compare-two-lists/) - Free browser-only utility to diff two lists, find duplicates, and inspect unique items with zero account or file upload.
+- [TwinFork](https://uniqueoss.com/docs/twinfork) – Branch local test environments, compare behavior after edits, and replay a failing checkout using synthetic test data.
 
 ---
 
