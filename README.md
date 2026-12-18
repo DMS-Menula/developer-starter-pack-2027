@@ -257,6 +257,7 @@ Perfect for:
 - [Hack The Box](https://www.hackthebox.com/) – Practice cybersecurity skills through authorized training environments.
 - [CTFlearn](https://ctflearn.com/) – Learn cybersecurity concepts through capture-the-flag challenges.
 - [AIDAN](https://aidan.agentcat.app/?lang=en) – Free AI practice, course books, and a 30-question level check across 15 practical tracks covering prompt design, workflow automation, and agent operations.
+- [BlenderAPI 3D & Render Glossary](https://blenderapi.com/render-glossary) - Free reference for 3D graphics and rendering (path tracing, BVH, PBR shading, color management, 3D file formats) with in-browser labs such as a normal map generator, a Kelvin color temperature chart, and a BVH traversal visualizer. No signup.
 
 ---
 
