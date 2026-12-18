@@ -191,6 +191,7 @@ Perfect for:
 - [Health Vietnam MCP & Skills](https://github.com/healthvietnam/healthvietnam.com) – CC BY 4.0 open 15-language health library with 5 installable `SKILL.md` agent skills, a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 JSON APIs, and 41 free browser-private clinical calculators.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) – Open-source (Apache-2.0) persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes, with OKR DAG task routing, cross-model diff reviews, and iOS/Web owner approval.
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) – MIT-licensed Claude Code plugin for technical SEO audits, broken-link checks, and Product and Offer structured data.
+- [Keenable](https://keenable.ai) – Web search and page fetch API for AI agents, returning ranked results and pages as clean markdown, with official Python and TypeScript SDKs, the Keenable CLI, and a hosted MCP server (`https://api.keenable.ai/mcp`, API key).
 
 ---
 
