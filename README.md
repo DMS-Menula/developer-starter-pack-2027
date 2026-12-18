@@ -42,6 +42,7 @@ Perfect for:
 - [AppScreen](https://appscreen.pro/) – Create App Store and Google Play screenshots for mobile applications.
 - [HTTP Status Codes](https://bestlatestapps.com/tools/http-status-codes/) – Reference guide covering HTTP status codes, common causes, and solutions.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Inspect saved AI API responses and diagnose common API and streaming errors locally.
+- [Qiayan HAR File Analyzer](https://tools.qiayanai.com/tools/har-file-analyzer/) – Summarize errors, transfer sizes and slow requests by host from a browser HAR export.
 - [NoCert](https://nocert.io/) – Monitor TLS certificates and receive alerts before they expire.
 - [LogBrew](https://logbrew.co/) – Error monitoring that links each error to its logs and trace, with a generous free tier and an MCP server for AI agents.
 - [VS Code](https://code.visualstudio.com/) – Lightweight and extensible source-code editor.
