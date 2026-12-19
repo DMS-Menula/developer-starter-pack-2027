@@ -214,6 +214,7 @@ Perfect for:
 - [QuorumProof Compare Two Lists](https://quorumproof.com/tools/compare-two-lists/) - Free browser-only utility to diff two lists, find duplicates, and inspect unique items with zero account or file upload.
 - [SpokesX SRT to WebVTT & Transcript Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) – Free browser-only utility to convert SubRip (.srt) and HTML5 WebVTT (.vtt) subtitles bidirectionally, shift cue timestamps in milliseconds, extract indexable HTML5 video transcripts, and plan WCAG 2.2 audio description gaps with zero account or file upload.
 - [cv.cm Chmod Calculator](https://cv.cm/en/chmod/) – Tick read, write and execute boxes or type 755 / rwxr-xr-x to get the octal, symbolic and ready-to-copy chmod command, with setuid, setgid, sticky bits and a safe recursive (-R) variant. Runs in the browser.
+- [YearSheet 2027](https://suyuelab.com/yearsheet/) – Free browser-based 2027 wall calendar generator that turns `.ics` files into print-ready vector PDFs (A4, Letter, A0, A1, and 24×36" Arch D with 3mm bleed) with dual-country public holidays and multi-day milestones; no sign-up.
 
 ---
 
