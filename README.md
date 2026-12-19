@@ -162,6 +162,7 @@ Perfect for:
 - [LocalFileKit](https://www.getlocalfilekit.com) – Free in-browser media converters: compress video, convert MOV/MKV/WebM to MP4, extract audio to MP3, turn clips into GIFs, plus image (WebP/AVIF) and PDF tools. Files are processed on your device and never uploaded; no sign-up.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) – Open-source (Apache-2.0) framework from HeyGen for making videos in HTML, CSS and JavaScript and turning them into MP4 from the command line; it ships agent skills so Claude Code, Codex or Cursor can write and edit the video for you.
 - [Magic Hour](https://magichour.ai/products/image-to-video) – Browser-based AI video, image, and audio creation platform with free no-sign-up guest image-to-video clips (3-second 480p MP4 with audio and watermark, 3 free generations/day shared across video and audio tools), plus a REST API and hosted MCP server ([API docs](https://docs.magichour.ai/introduction)).
+- [SnapShrink](https://snapshrinktools.com/) – Free browser-only image toolkit: batch compress and convert (WebP, JPEG, PNG, ICO), resize and crop to exact sizes, make print sheets and EXIF-stripped exports for up to 60 files without uploading.
 
 ---
 
