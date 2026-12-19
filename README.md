@@ -240,6 +240,7 @@ Perfect for:
 - [Firebase](https://firebase.google.com/) – Google's application development platform with hosting and backend services.
 - [Shipvela](https://shipvela.com/) – React/Vite and static hosting platform with a free Hobby plan.
 - [deed.page](https://deed.page/) – Publish static websites through a simple API or AI-agent workflow.
+- [BrewPage](https://brewpage.app/) – Publish HTML or Markdown pages, small static sites and files for free without an account; you set how long each page stays.
 
 ---
 
