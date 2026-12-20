@@ -196,6 +196,7 @@ Perfect for:
 - [Keenable](https://keenable.ai) – Web search and page fetch API for AI agents, returning ranked results and pages as clean markdown, with official Python and TypeScript SDKs, the Keenable CLI, and a hosted MCP server (`https://api.keenable.ai/mcp`, API key).
 - [TokenMost](https://tokenmost.com/en.html) – Directory of free AI API quotas, trial credits, and discounts; each entry links to the provider's official page with the date it was checked, and offers are marked verified, pending re-check, or expired.
 - [Agnost AI](https://agnost.ai/) – Evals platform for AI agents in production: judges every conversation and OpenTelemetry trace against plain-English checks, turns failures into eval datasets, and runs evals as a CI check on pull requests, with a free plan.
+- [ReMynd](https://remyndai.com/) -  ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Works with Claude Code, Codex, or any MCP agent on the free plan; cloud AI uses zero-retention endpoints.
 
 ---
 
