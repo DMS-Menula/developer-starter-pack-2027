@@ -195,6 +195,7 @@ Perfect for:
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) – MIT-licensed Claude Code plugin for technical SEO audits, broken-link checks, and Product and Offer structured data.
 - [Keenable](https://keenable.ai) – Web search and page fetch API for AI agents, returning ranked results and pages as clean markdown, with official Python and TypeScript SDKs, the Keenable CLI, and a hosted MCP server (`https://api.keenable.ai/mcp`, API key).
 - [TokenMost](https://tokenmost.com/en.html) – Directory of free AI API quotas, trial credits, and discounts; each entry links to the provider's official page with the date it was checked, and offers are marked verified, pending re-check, or expired.
+- [Agnost AI](https://agnost.ai/) – Evals platform for AI agents in production: judges every conversation and OpenTelemetry trace against plain-English checks, turns failures into eval datasets, and runs evals as a CI check on pull requests, with a free plan.
 
 ---
 
