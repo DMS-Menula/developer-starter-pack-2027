@@ -164,6 +164,7 @@ Perfect for:
 - [HyperFrames](https://github.com/heygen-com/hyperframes) – Open-source (Apache-2.0) framework from HeyGen for making videos in HTML, CSS and JavaScript and turning them into MP4 from the command line; it ships agent skills so Claude Code, Codex or Cursor can write and edit the video for you.
 - [Magic Hour](https://magichour.ai/products/image-to-video) – Browser-based AI video, image, and audio creation platform with free no-sign-up guest image-to-video clips (3-second 480p MP4 with audio and watermark, 3 free generations/day shared across video and audio tools), plus a REST API and hosted MCP server ([API docs](https://docs.magichour.ai/introduction)).
 - [SnapShrink](https://snapshrinktools.com/) – Free browser-only image toolkit: batch compress and convert (WebP, JPEG, PNG, ICO), resize and crop to exact sizes, make print sheets and EXIF-stripped exports for up to 60 files without uploading.
+- [CineShot Studio](https://jungal.live/studio/) – Open-source Screen Studio alternative for Windows and browser: record your screen or drop any OBS MP4 to add damped spring auto-zoom (with 1-click local motion hotspot scanning), 320-bin audio waveforms, 48kHz AAC sync, and zero-upload WebCodecs H.264 MP4 export (free 720p no sign-up, optional $19 one-time Pro). [GitHub (MIT)](https://github.com/ylty1516/cineshot-studio).
 
 ---
 
