@@ -221,6 +221,7 @@ Perfect for:
 - [YearSheet 2027](https://suyuelab.com/yearsheet/) – Free browser-based 2027 wall calendar generator that turns `.ics` files into print-ready vector PDFs (A4, Letter, A0, A1, and 24×36" Arch D with 3mm bleed) with dual-country public holidays and multi-day milestones; no sign-up.
 - [Caffeine Half-Life & Sleep Cutoff Open Data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) – Open-source (`CC-BY-4.0`) EFSA caffeine half-life decay matrix, bedtime cutoff schedule, 31-drink MAFF/MEXT/USDA/CSPI dataset (CSV/JSON), printable charts, and zero-dependency Python 3 CLI for checking late-night coding caffeine cutoffs.
 - [ScrapingRabbit cURL Converter](https://scrapingrabbit.com/free-tools/curl-converter) – Convert a cURL command to Python, JavaScript fetch, Node axios, Go, PHP, Ruby, Java, C#, Rust or JSON, keeping headers, data, forms, auth and cookies. Free.
+- [IAP Screenshot Check](https://iapscreenshot.com/) – Free browser-based App Store in-app purchase review screenshot checker that validates pixel dimensions, file format, and alpha channel locally for iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro; no sign-up or upload.
 
 ---
 
