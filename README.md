@@ -199,6 +199,7 @@ Perfect for:
 - [ReMynd](https://remyndai.com/) -  ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Works with Claude Code, Codex, or any MCP agent on the free plan; cloud AI uses zero-retention endpoints.
 
 ---
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
 
 ## ⚙️ Developer Productivity & Utilities
 
