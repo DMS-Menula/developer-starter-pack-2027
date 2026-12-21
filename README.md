@@ -145,6 +145,7 @@ Perfect for:
 - [NoSignups](https://nosignups.net/) – Discover useful online utilities without unnecessary registration.
 - [TrustCaptcha widget](https://docs.trustcomponent.com/captcha/widget/javascript/) – Add bot protection to HTML forms with a custom element and verify the token on the server.
 - [SeedTopic](https://seedtopic.com/en/features/reddit-marketing-api) – Self-serve Reddit marketing workflow and OpenAPI 3.1 REST API (`/api/client/v1`) with subreddit rule pre-checks, scheduled posting, logged-out visibility verification, and webhooks (includes free brand diagnosis).
+- [email59](https://b59.link/wl-devpack-e59) – Developer email API, SMTP relay, and MCP server with a daily-renewing free tier (200 emails/day, no credit card), email-code sign-up, and built-in unsubscribe/blocklist handling.
 
 ---
 
