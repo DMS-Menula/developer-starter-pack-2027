@@ -95,6 +95,7 @@ Perfect for:
 - [21st.dev](https://21st.dev/) – Discover and use community-created UI components for modern web applications.
 - [UI Faces](https://uifaces.co/) – Find avatar and profile image resources for interface mockups.
 - [Background Patterns](https://patterncraft.store/) – Explore decorative backgrounds and patterns for website designs.
+- [Maestro B2B ad and landing page examples](https://maestrogtm.com/b2b-ad-landing-page-examples/) – Compare landing page headlines and buttons with the ads that brought visitors there.
 
 ---
 
