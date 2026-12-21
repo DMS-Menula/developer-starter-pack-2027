@@ -200,6 +200,7 @@ Perfect for:
 - [TokenMost](https://tokenmost.com/en.html) – Directory of free AI API quotas, trial credits, and discounts; each entry links to the provider's official page with the date it was checked, and offers are marked verified, pending re-check, or expired.
 - [Agnost AI](https://agnost.ai/) – Evals platform for AI agents in production: judges every conversation and OpenTelemetry trace against plain-English checks, turns failures into eval datasets, and runs evals as a CI check on pull requests, with a free plan.
 - [ReMynd](https://remyndai.com/) -  ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Works with Claude Code, Codex, or any MCP agent on the free plan; cloud AI uses zero-retention endpoints.
+- [Google AI Overview Scraper (Apify)](https://apify.com/johnvc/google-ai-overview-api) – Retrieves Google AI Overview answer text and cited source URLs as structured JSON for AI search visibility, RAG and SEO workflows.
 
 ---
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
