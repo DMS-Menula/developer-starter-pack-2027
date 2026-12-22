@@ -109,6 +109,7 @@ Perfect for:
 - [Sakuga VFX](https://sakuga-vfx.vercel.app/gallery/) – Anime-inspired interactive UI effects and animated controls.
 - [UI Sound Effects](https://uisfx.com/) – Discover sound effects that can add audio feedback to user interfaces.
 - [Scroll Tide](https://www.scrolltide.co/) – Find scroll-based animation ideas and interactive website templates.
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) – Explore an animated sky and read the WGSL shaders that draw the clouds and lightning.
 - [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) – 176 web animation techniques with live demos, plain settings and ready prompts for AI assistants.
 - [Mova UI](https://mova-ui.com/) – Open-source (MIT) library of 220+ interactive React motion components, View Transitions, and Liquid Glass controls with an offline CLI.
 
