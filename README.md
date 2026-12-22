@@ -110,6 +110,7 @@ Perfect for:
 - [UI Sound Effects](https://uisfx.com/) – Discover sound effects that can add audio feedback to user interfaces.
 - [Scroll Tide](https://www.scrolltide.co/) – Find scroll-based animation ideas and interactive website templates.
 - [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) – 176 web animation techniques with live demos, plain settings and ready prompts for AI assistants.
+- [Mova UI](https://mova-ui.com/) – Open-source (MIT) library of 220+ interactive React motion components, View Transitions, and Liquid Glass controls with an offline CLI.
 
 ---
 
@@ -130,6 +131,7 @@ Perfect for:
 - [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
 - [cv.cm PNG to SVG](https://cv.cm/en/png-to-svg/) – Trace a PNG, JPG, WebP or GIF into an SVG vector in the browser, with logo, detailed, smooth or black-and-white modes, 2 to 64 colours and background removal. Nothing is uploaded.
 - [WarpImage Image Warper](https://warpimage.com/image-warper) – Free browser-based WebGL image warper with 15 Photoshop-style warp presets (arc, arch, wave, fisheye, bulge), perspective tilt, and a draggable bicubic mesh. Runs locally with transparent PNG export.
+- [SellVivid Amazon A+ Templates](https://sellvivid.com/templates/amazon-a-plus) – Free browser-based Amazon Basic A+ Content template library and builder with SP-API pixel dimensions, character limits, and layout compliance checks.
 
 ---
 
@@ -201,10 +203,9 @@ Perfect for:
 - [Agnost AI](https://agnost.ai/) – Evals platform for AI agents in production: judges every conversation and OpenTelemetry trace against plain-English checks, turns failures into eval datasets, and runs evals as a CI check on pull requests, with a free plan.
 - [ReMynd](https://remyndai.com/) -  ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Works with Claude Code, Codex, or any MCP agent on the free plan; cloud AI uses zero-retention endpoints.
 - [Google AI Overview Scraper (Apify)](https://apify.com/johnvc/google-ai-overview-api) – Retrieves Google AI Overview answer text and cited source URLs as structured JSON for AI search visibility, RAG and SEO workflows.
-
----
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
 - [Memos](https://memos.day/) – Personal notebook for thoughts, photos, and voice notes with a 36-tool Streamable HTTP MCP server for Claude, Cursor, and Codex.
+- [Can](https://can.zeeland.studio/) – Local-first infinite canvas for visual notes, diagrams, mind maps, and flowcharts with a built-in MCP server and React SDK.
 
 ## ⚙️ Developer Productivity & Utilities
 
@@ -227,6 +228,7 @@ Perfect for:
 - [Caffeine Half-Life & Sleep Cutoff Open Data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) – Open-source (`CC-BY-4.0`) EFSA caffeine half-life decay matrix, bedtime cutoff schedule, 31-drink MAFF/MEXT/USDA/CSPI dataset (CSV/JSON), printable charts, and zero-dependency Python 3 CLI for checking late-night coding caffeine cutoffs.
 - [ScrapingRabbit cURL Converter](https://scrapingrabbit.com/free-tools/curl-converter) – Convert a cURL command to Python, JavaScript fetch, Node axios, Go, PHP, Ruby, Java, C#, Rust or JSON, keeping headers, data, forms, auth and cookies. Free.
 - [IAP Screenshot Check](https://iapscreenshot.com/) – Free browser-based App Store in-app purchase review screenshot checker that validates pixel dimensions, file format, and alpha channel locally for iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro; no sign-up or upload.
+- [Cublet](https://cublet.cc/) – Open-source (MIT) macOS disk space analyzer and cleaner for Xcode, Docker, and AI tool caches with a built-in local Rust MCP server.
 
 ---
 
