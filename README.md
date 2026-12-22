@@ -110,6 +110,7 @@ Perfect for:
 - [UI Sound Effects](https://uisfx.com/) – Discover sound effects that can add audio feedback to user interfaces.
 - [Scroll Tide](https://www.scrolltide.co/) – Find scroll-based animation ideas and interactive website templates.
 - [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) – 176 web animation techniques with live demos, plain settings and ready prompts for AI assistants.
+- [Mova UI](https://mova-ui.com/) – Open-source (MIT) library of 220+ interactive React motion components, View Transitions, and Liquid Glass controls with an offline CLI.
 
 ---
 
