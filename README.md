@@ -79,6 +79,7 @@ Perfect for:
 - [Motion Primitives](https://motion-primitives.com/) – Reusable motion components and animation patterns for React.
 - [Cult UI](https://cult-ui.com/) – Collection of creative, customizable components for modern web development.
 - [Affect UI](https://affectui.com/) – Browse interactive UI components and interface elements.
+- [Shadcnblocks](https://www.shadcnblocks.com/) – Free and paid shadcn/ui blocks, components and templates for React and Tailwind CSS.
 
 ---
 
