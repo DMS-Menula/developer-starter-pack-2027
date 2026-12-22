@@ -204,6 +204,7 @@ Perfect for:
 
 ---
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
+- [Can](https://can.zeeland.studio/) – Local-first infinite canvas for visual notes, diagrams, mind maps, and flowcharts with a built-in MCP server and React SDK.
 
 ## ⚙️ Developer Productivity & Utilities
 
