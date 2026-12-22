@@ -130,6 +130,7 @@ Perfect for:
 - [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
 - [cv.cm PNG to SVG](https://cv.cm/en/png-to-svg/) – Trace a PNG, JPG, WebP or GIF into an SVG vector in the browser, with logo, detailed, smooth or black-and-white modes, 2 to 64 colours and background removal. Nothing is uploaded.
 - [WarpImage Image Warper](https://warpimage.com/image-warper) – Free browser-based WebGL image warper with 15 Photoshop-style warp presets (arc, arch, wave, fisheye, bulge), perspective tilt, and a draggable bicubic mesh. Runs locally with transparent PNG export.
+- [SellVivid Amazon A+ Templates](https://sellvivid.com/templates/amazon-a-plus) – Free browser-based Amazon Basic A+ Content template library and builder with SP-API pixel dimensions, character limits, and layout compliance checks.
 
 ---
 
