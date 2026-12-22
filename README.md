@@ -204,6 +204,7 @@ Perfect for:
 
 ---
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
+- [Memos](https://memos.day/) – Personal notebook for thoughts, photos, and voice notes with a 36-tool Streamable HTTP MCP server for Claude, Cursor, and Codex.
 
 ## ⚙️ Developer Productivity & Utilities
 
