@@ -259,6 +259,7 @@ Perfect for:
 - [Shipvela](https://shipvela.com/) – React/Vite and static hosting platform with a free Hobby plan.
 - [deed.page](https://deed.page/) – Publish static websites through a simple API or AI-agent workflow.
 - [BrewPage](https://brewpage.app/) – Publish HTML or Markdown pages, small static sites and files for free without an account; you set how long each page stays.
+- [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) - Free VPS with root SSH (1 vCPU, 2 GB RAM, 20 GB NVMe) for 10 months, for students at partner schools of Fondation Simafri.
 
 ---
 
