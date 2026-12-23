@@ -219,6 +219,7 @@ Perfect for:
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Inspect stored API responses and troubleshoot common errors.
 - [NoCert](https://nocert.io/) – Monitor SSL/TLS certificate expiration dates.
 - [NoSignups](https://nosignups.net/) – Find useful no-registration online tools.
+- [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) – Zero-upload browser tool (MIT) that tests PDFs locally for fake black-box redactions and leaked metadata.
 - [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools for developers and everyday tasks, including JSON, regex, encoding, image, PDF and AI tools. Most tools run on your device and need no signup.
 - [cv.cm](https://cv.cm/en/) – Cloud clipboard that shares text, images or files through one short link (no account; deleted after 10 views or 24 hours), plus 300+ free browser tools for developers such as JSON, regex, Base64, JWT, diff, cron, chmod and hash.
 - [AutoCat Dev Tools](https://autocatsol.com/dev/) – 32 free browser-only utilities for developers — JSON formatter, regex tester, JWT decoder, Base64 and URL encoder, cron parser, CSV to JSON, SQL formatter, UUID and SHA hash, Unix timestamp, text diff, PDF merge and Markdown preview. No account, nothing uploaded.
@@ -336,6 +337,7 @@ Tip: Follow step-by-step, don't rush 🚶‍♂️
 - [Free For Dev](https://github.com/ripienaar/free-for-dev) – List of software and services with useful free tiers.
 - [CS Video Courses](https://github.com/Developer-Y/cs-video-courses) – Collection of computer science video courses.
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) – Collection of resources for discovering free LLM API options.
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) – Source-audited MIT catalog and CLI covering 16 open speech, ASR, and full-duplex voice-agent benchmarks.
 
 ---
 
