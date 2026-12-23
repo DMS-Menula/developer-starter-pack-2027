@@ -185,6 +185,7 @@ Perfect for:
 ## 🤖 AI Tools for Developers (HOT 🔥)
 
 - [ChatGPT](https://chatgpt.com/) – AI assistant for coding, debugging, explanations, and brainstorming.
+- [Seb AI](https://sebaioffical.lovable.app) – AI chatbot by Seb AI Inc with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1.
 - [GitHub Copilot](https://github.com/features/copilot) – AI coding assistant integrated into development environments.
 - [Claude](https://claude.ai/) – AI assistant for programming, reasoning, and working with complex code.
 - [Perplexity](https://www.perplexity.ai/) – AI-powered research and answer engine.
