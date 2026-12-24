@@ -208,6 +208,7 @@ Perfect for:
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
 - [Memos](https://memos.day/) – Personal notebook for thoughts, photos, and voice notes with a 36-tool Streamable HTTP MCP server for Claude, Cursor, and Codex.
 - [Can](https://can.zeeland.studio/) – Local-first infinite canvas for visual notes, diagrams, mind maps, and flowcharts with a built-in MCP server and React SDK.
+- [Memory Cloud](https://www.memcloud.app/) – Shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision, preference, or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are open source under Apache-2.0.
 
 ## ⚙️ Developer Productivity & Utilities
 
