@@ -232,6 +232,7 @@ Perfect for:
 - [IAP Screenshot Check](https://iapscreenshot.com/) – Free browser-based App Store in-app purchase review screenshot checker that validates pixel dimensions, file format, and alpha channel locally for iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro; no sign-up or upload.
 - [Cublet](https://cublet.cc/) – Open-source (MIT) macOS disk space analyzer and cleaner for Xcode, Docker, and AI tool caches with a built-in local Rust MCP server.
 - [Seonix Schema Validator](https://seonix.ai/tools/schema-validator) – Free JSON-LD validator: paste code or enter a page URL to see syntax errors by line and column and missing properties that Google documents as required. Pasted code is checked in the browser; no sign-up.
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based tools for data files: clean, validate, merge and split CSV, remove Excel duplicates, convert JSONL to CSV, and view or convert Parquet and SQLite - all locally, no sign-up.
 
 ---
 
