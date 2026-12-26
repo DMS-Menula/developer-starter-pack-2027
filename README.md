@@ -356,7 +356,7 @@ Tip: Follow step-by-step, don't rush 🚶‍♂️
 - [Free CV Maker](https://free-cv-maker.web-free.site/) – Free browser-based CV and resume builder with PDF download and no sign-up.
 - [Aethel](https://aethel.pro/practice) – AI-powered interview practice for developers.
 - [CareerBldr](https://careerbldr.com/) – Resume and cover letter builder that tailors applications to job descriptions.
-- [OfferWoo](https://offerwoo.com/en/) – Resume- and JD-grounded EN/ZH interview prep & real-time assistant with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback; 30-min/14-day free trial, then one-time paid packs from US$39.99.
+- [OfferWoo](https://offerwoo.com/en/) – Resume- and JD-grounded EN/ZH interview prep & real-time assistant with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback (no OS exclusion); 30-min/14-day free trial, then one-time paid packs from US$39.99.
 - [Resume Builders](https://www.google.com/search?q=free+resume+builders) – Find tools for creating professional resumes.
 - [Interview Preparation](https://www.google.com/search?q=developer+interview+preparation) – Resources for preparing for technical interviews.
 - [Coding Challenges](https://www.google.com/search?q=programming+coding+challenges) – Find programming challenges to improve problem-solving skills.
