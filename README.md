@@ -170,6 +170,7 @@ Perfect for:
 - [Magic Hour](https://magichour.ai/products/image-to-video) – Browser-based AI video, image, and audio creation platform with free no-sign-up guest image-to-video clips (3-second 480p MP4 with audio and watermark, 3 free generations/day shared across video and audio tools), plus a REST API and hosted MCP server ([API docs](https://docs.magichour.ai/introduction)).
 - [SnapShrink](https://snapshrinktools.com/) – Free browser-only image toolkit: batch compress and convert (WebP, JPEG, PNG, ICO), resize and crop to exact sizes, make print sheets and EXIF-stripped exports for up to 60 files without uploading.
 - [CineShot Studio](https://jungal.live/studio/) – Open-source Screen Studio alternative for Windows and browser: record your screen or drop any OBS MP4 to add damped spring auto-zoom (with 1-click local motion hotspot scanning), 320-bin audio waveforms, 48kHz AAC sync, and zero-upload WebCodecs H.264 MP4 export (free 720p no sign-up, optional $19 one-time Pro). [GitHub (MIT)](https://github.com/ylty1516/cineshot-studio).
+- [Last Frame Extractor](https://www.elabsai.com/tools/last-frame-extractor/) – Free browser tool that saves the last frame of a video as a full-size PNG, useful as the first frame of the next AI video clip; the video is not uploaded and no sign-up is needed. Also available as an open-source MCP server for coding agents: [last-frame-mcp](https://github.com/E-Labs-AI/last-frame-mcp).
 
 ---
 
