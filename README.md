@@ -88,6 +88,7 @@ Perfect for:
 - [Navbar Gallery](https://www.navbar.gallery/) – Explore creative navigation bar designs and inspiration.
 - [Footer Design](https://www.footer.design/) – Discover website footer designs and layout ideas.
 - [CTA Gallery](https://www.cta.gallery/) – Collection of call-to-action sections and button design inspiration.
+- [Refto Explore](https://refto.one/explore) – Browse real websites by section, style, and category, with DESIGN.md notes to use as a reference (free; full lists need an account).
 - [Retro Styles](https://styles.refero.design/) – Explore retro-inspired interface styles and visual design references.
 - [Scroll Tide](https://www.scrolltide.co/) – Curated collection of scroll-driven website templates, prompts, and interactive design ideas.
 - [Sleek Design](https://sleek.design/) – Discover modern website designs and creative interface inspiration.
