@@ -208,6 +208,7 @@ Perfect for:
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
 - [Memos](https://memos.day/) – Personal notebook for thoughts, photos, and voice notes with a 36-tool Streamable HTTP MCP server for Claude, Cursor, and Codex.
 - [Can](https://can.zeeland.studio/) – Local-first infinite canvas for visual notes, diagrams, mind maps, and flowcharts with a built-in MCP server and React SDK.
+- [Outrun](https://outrun.to/) – Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models.
 
 ## ⚙️ Developer Productivity & Utilities
 
