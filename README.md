@@ -219,6 +219,7 @@ Perfect for:
 - [QCode](https://qcode.cc) – Independent API service for AI coding tools such as Claude Code and Codex CLI; one key supports Anthropic Messages and OpenAI-compatible (Chat Completions / Responses) endpoints, with setup guides for 50+ tools. Personal plans from $9/month; pay-as-you-go packs from $4.
 - [Memory Cloud](https://www.memcloud.app/) – Shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision, preference, or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are open source under Apache-2.0.
 - [MeetNewAI Coding Agent Benchmarks](https://meetnewai.com/models/coding-agents) – Compare coding agents by benchmark score, average cost per task, and completion time.
+- [RulesFile](https://rulesfile.com/) – Free browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules and Copilot instructions, with ready-made rules per tech stack and no sign-up.
 
 ## ⚙️ Developer Productivity & Utilities
 
