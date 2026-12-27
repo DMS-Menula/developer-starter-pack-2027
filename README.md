@@ -246,6 +246,8 @@ Perfect for:
 - [Seonix Schema Validator](https://seonix.ai/tools/schema-validator) – Free JSON-LD validator: paste code or enter a page URL to see syntax errors by line and column and missing properties that Google documents as required. Pasted code is checked in the browser; no sign-up.
 - [ThemeForge](https://suyuelab.com/themeforge/) – Free browser-based color theme converter and WCAG 2.1 AA contrast checker for VS Code (`.vsix`), Zed, Ghostty, WezTerm, Alacritty, Kitty, and iTerm2; no sign-up.
 - [ZeroLog Pipeline Converter](https://pipeline-converter.zerolog.ch/) – Open-source (MIT) browser tool that converts CI/CD pipeline files between platforms such as GitHub Actions, GitLab CI, and Jenkins locally, and lists what needs manual work.
+- [PDFFields JWT Decoder](https://www.pdffields.com/jwt-decoder) - Free browser-local JWT decoder, JSON formatter, regex tester, and PDF-to-Excel utilities with 0 KB uploaded and zero signup.
+- [IsDownNow](https://isdownnow.com/) - Free, no-signup real-time website outage checker, uptime monitor, and public status directory. Checks whether major services and custom domains are down globally or just for you, with instant HTTP status and response-time diagnostics. 
 
 ---
 
