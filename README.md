@@ -248,6 +248,7 @@ Perfect for:
 - [ZeroLog Pipeline Converter](https://pipeline-converter.zerolog.ch/) – Open-source (MIT) browser tool that converts CI/CD pipeline files between platforms such as GitHub Actions, GitLab CI, and Jenkins locally, and lists what needs manual work.
 - [PDFFields JWT Decoder](https://www.pdffields.com/jwt-decoder) - Free browser-local JWT decoder, JSON formatter, regex tester, and PDF-to-Excel utilities with 0 KB uploaded and zero signup.
 - [IsDownNow](https://isdownnow.com/) - Free, no-signup real-time website outage checker, uptime monitor, and public status directory. Checks whether major services and custom domains are down globally or just for you, with instant HTTP status and response-time diagnostics. 
+- [AI Token Cost Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) – Estimate a monthly API bill with separate rates for uncached input, cache reads, cache writes and output.
 
 ---
 
