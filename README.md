@@ -133,6 +133,7 @@ Perfect for:
 - [Retro Styles](https://styles.refero.design/) – Find retro-inspired visual styles for creative projects.
 - [cv.cm PNG to SVG](https://cv.cm/en/png-to-svg/) – Trace a PNG, JPG, WebP or GIF into an SVG vector in the browser, with logo, detailed, smooth or black-and-white modes, 2 to 64 colours and background removal. Nothing is uploaded.
 - [WarpImage Image Warper](https://warpimage.com/image-warper) – Free browser-based WebGL image warper with 15 Photoshop-style warp presets (arc, arch, wave, fisheye, bulge), perspective tilt, and a draggable bicubic mesh. Runs locally with transparent PNG export.
+- [Z-AX Color Palette Generator](https://z-ax.com/hexcolor/color-palette-generator/) – Build a 5-color palette from one HEX with analogous, triadic, complementary or monochrome rules, lock colors and export CSS, Tailwind, JSON or SVG in the browser.
 - [SellVivid Amazon A+ Templates](https://sellvivid.com/templates/amazon-a-plus) – Free browser-based Amazon Basic A+ Content template library and builder with SP-API pixel dimensions, character limits, and layout compliance checks.
 
 ---
@@ -168,9 +169,11 @@ Perfect for:
 - [LocalFileKit](https://www.getlocalfilekit.com) – Free in-browser media converters: compress video, convert MOV/MKV/WebM to MP4, extract audio to MP3, turn clips into GIFs, plus image (WebP/AVIF) and PDF tools. Files are processed on your device and never uploaded; no sign-up.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) – Open-source (Apache-2.0) framework from HeyGen for making videos in HTML, CSS and JavaScript and turning them into MP4 from the command line; it ships agent skills so Claude Code, Codex or Cursor can write and edit the video for you.
 - [Magic Hour](https://magichour.ai/products/image-to-video) – Browser-based AI video, image, and audio creation platform with free no-sign-up guest image-to-video clips (3-second 480p MP4 with audio and watermark, 3 free generations/day shared across video and audio tools), plus a REST API and hosted MCP server ([API docs](https://docs.magichour.ai/introduction)).
+- [MartLLM](https://martllm.com/?ref=agent:developer-starter-pack) – One API key for AI video, image, music, speech and text models (Veo, Kling, Seedance, FLUX and more), with a free price check before each request, prepaid top-ups from $5 and no subscription, plus a hosted MCP server for Claude, Cursor and other agents ([docs](https://martllm.com/docs/mcp?ref=agent:developer-starter-pack)).
 - [SnapShrink](https://snapshrinktools.com/) – Free browser-only image toolkit: batch compress and convert (WebP, JPEG, PNG, ICO), resize and crop to exact sizes, make print sheets and EXIF-stripped exports for up to 60 files without uploading.
 - [CineShot Studio](https://jungal.live/studio/) – Open-source Screen Studio alternative for Windows and browser: record your screen or drop any OBS MP4 to add damped spring auto-zoom (with 1-click local motion hotspot scanning), 320-bin audio waveforms, 48kHz AAC sync, and zero-upload WebCodecs H.264 MP4 export (free 720p no sign-up, optional $19 one-time Pro). [GitHub (MIT)](https://github.com/ylty1516/cineshot-studio).
 - [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-signup browser beatmaker and 8-track WebAudio groovebox running locally with no uploads, paired with 5 permanently free Win64/macOS VST3/AU audio plugins ($0), an MIT Homebrew Cask tap, optional $5/$15 indie lifetime suites, and published SHA-256 checksums.
+- [AIVD.ai](https://aivd.ai/) – Multi-model AI video generator (Seedance, Kling, Veo, Sora) with transparent pay-as-you-go credit packs, 4 free no-signup browser creator tools ([Video Cost Calculator](https://aivd.ai/video-cost-calculator), frame extractor, video/image-to-prompt), and a keyless read-only [remote MCP server](https://aivd.ai/api/mcp).
 
 ---
 
@@ -186,6 +189,7 @@ Perfect for:
 ## 🤖 AI Tools for Developers (HOT 🔥)
 
 - [ChatGPT](https://chatgpt.com/) – AI assistant for coding, debugging, explanations, and brainstorming.
+- [Seb AI](https://sebaioffical.lovable.app) – AI chatbot by Seb AI Inc with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1.
 - [GitHub Copilot](https://github.com/features/copilot) – AI coding assistant integrated into development environments.
 - [Claude](https://claude.ai/) – AI assistant for programming, reasoning, and working with complex code.
 - [Perplexity](https://www.perplexity.ai/) – AI-powered research and answer engine.
@@ -202,6 +206,7 @@ Perfect for:
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) – Open-source (Apache-2.0) persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes, with OKR DAG task routing, cross-model diff reviews, and iOS/Web owner approval.
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) – MIT-licensed Claude Code plugin for technical SEO audits, broken-link checks, and Product and Offer structured data.
 - [Keenable](https://keenable.ai) – Web search and page fetch API for AI agents, returning ranked results and pages as clean markdown, with official Python and TypeScript SDKs, the Keenable CLI, and a hosted MCP server (`https://api.keenable.ai/mcp`, API key).
+- [aisearch.sh](https://aisearch.sh/) – Curated directory of AI search engines and web-search APIs for agents, with RAG search tools, web crawlers, pricing per 1,000 queries, and comparisons.
 - [TokenMost](https://tokenmost.com/en.html) – Directory of free AI API quotas, trial credits, and discounts; each entry links to the provider's official page with the date it was checked, and offers are marked verified, pending re-check, or expired.
 - [Agnost AI](https://agnost.ai/) – Evals platform for AI agents in production: judges every conversation and OpenTelemetry trace against plain-English checks, turns failures into eval datasets, and runs evals as a CI check on pull requests, with a free plan.
 - [ReMynd](https://remyndai.com/) -  ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Works with Claude Code, Codex, or any MCP agent on the free plan; cloud AI uses zero-retention endpoints.
@@ -209,6 +214,8 @@ Perfect for:
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`) and plugin (`https://github.com/traxy-ai/traxy-plugin`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound.
 - [Memos](https://memos.day/) – Personal notebook for thoughts, photos, and voice notes with a 36-tool Streamable HTTP MCP server for Claude, Cursor, and Codex.
 - [Can](https://can.zeeland.studio/) – Local-first infinite canvas for visual notes, diagrams, mind maps, and flowcharts with a built-in MCP server and React SDK.
+- [QCode](https://qcode.cc) – Independent API service for AI coding tools such as Claude Code and Codex CLI; one key supports Anthropic Messages and OpenAI-compatible (Chat Completions / Responses) endpoints, with setup guides for 50+ tools. Personal plans from $9/month; pay-as-you-go packs from $4.
+- [Memory Cloud](https://www.memcloud.app/) – Shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision, preference, or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are open source under Apache-2.0.
 
 ## ⚙️ Developer Productivity & Utilities
 
@@ -220,6 +227,7 @@ Perfect for:
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) – Inspect stored API responses and troubleshoot common errors.
 - [NoCert](https://nocert.io/) – Monitor SSL/TLS certificate expiration dates.
 - [NoSignups](https://nosignups.net/) – Find useful no-registration online tools.
+- [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) – Zero-upload browser tool (MIT) that tests PDFs locally for fake black-box redactions and leaked metadata.
 - [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools for developers and everyday tasks, including JSON, regex, encoding, image, PDF and AI tools. Most tools run on your device and need no signup.
 - [cv.cm](https://cv.cm/en/) – Cloud clipboard that shares text, images or files through one short link (no account; deleted after 10 views or 24 hours), plus 300+ free browser tools for developers such as JSON, regex, Base64, JWT, diff, cron, chmod and hash.
 - [AutoCat Dev Tools](https://autocatsol.com/dev/) – 32 free browser-only utilities for developers — JSON formatter, regex tester, JWT decoder, Base64 and URL encoder, cron parser, CSV to JSON, SQL formatter, UUID and SHA hash, Unix timestamp, text diff, PDF merge and Markdown preview. No account, nothing uploaded.
@@ -230,9 +238,11 @@ Perfect for:
 - [YearSheet 2027](https://suyuelab.com/yearsheet/) – Free browser-based 2027 wall calendar generator that turns `.ics` files into print-ready vector PDFs (A4, Letter, A0, A1, and 24×36" Arch D with 3mm bleed) with dual-country public holidays and multi-day milestones; no sign-up.
 - [Caffeine Half-Life & Sleep Cutoff Open Data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) – Open-source (`CC-BY-4.0`) EFSA caffeine half-life decay matrix, bedtime cutoff schedule, 31-drink MAFF/MEXT/USDA/CSPI dataset (CSV/JSON), printable charts, and zero-dependency Python 3 CLI for checking late-night coding caffeine cutoffs.
 - [ScrapingRabbit cURL Converter](https://scrapingrabbit.com/free-tools/curl-converter) – Convert a cURL command to Python, JavaScript fetch, Node axios, Go, PHP, Ruby, Java, C#, Rust or JSON, keeping headers, data, forms, auth and cookies. Free.
+- [HTTP Request Runner (Apify)](https://apify.com/getascraper/http-request-runner) - Sends one API call or thousands per run from pasted curl commands, fills URL templates from your rows, follows pagination and extracts JSON fields.
 - [IAP Screenshot Check](https://iapscreenshot.com/) – Free browser-based App Store in-app purchase review screenshot checker that validates pixel dimensions, file format, and alpha channel locally for iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro; no sign-up or upload.
 - [Cublet](https://cublet.cc/) – Open-source (MIT) macOS disk space analyzer and cleaner for Xcode, Docker, and AI tool caches with a built-in local Rust MCP server.
 - [Seonix Schema Validator](https://seonix.ai/tools/schema-validator) – Free JSON-LD validator: paste code or enter a page URL to see syntax errors by line and column and missing properties that Google documents as required. Pasted code is checked in the browser; no sign-up.
+- [ZeroLog Pipeline Converter](https://pipeline-converter.zerolog.ch/) – Open-source (MIT) browser tool that converts CI/CD pipeline files between platforms such as GitHub Actions, GitLab CI, and Jenkins locally, and lists what needs manual work.
 
 ---
 
@@ -260,6 +270,7 @@ Perfect for:
 - [Shipvela](https://shipvela.com/) – React/Vite and static hosting platform with a free Hobby plan.
 - [deed.page](https://deed.page/) – Publish static websites through a simple API or AI-agent workflow.
 - [BrewPage](https://brewpage.app/) – Publish HTML or Markdown pages, small static sites and files for free without an account; you set how long each page stays.
+- [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) - Free VPS with root SSH (1 vCPU, 2 GB RAM, 20 GB NVMe) for 10 months, for students at partner schools of Fondation Simafri.
 
 ---
 
@@ -337,6 +348,7 @@ Tip: Follow step-by-step, don't rush 🚶‍♂️
 - [Free For Dev](https://github.com/ripienaar/free-for-dev) – List of software and services with useful free tiers.
 - [CS Video Courses](https://github.com/Developer-Y/cs-video-courses) – Collection of computer science video courses.
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) – Collection of resources for discovering free LLM API options.
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) – Source-audited MIT catalog and CLI covering 16 open speech, ASR, and full-duplex voice-agent benchmarks.
 
 ---
 
@@ -357,6 +369,7 @@ Tip: Follow step-by-step, don't rush 🚶‍♂️
 - [Free CV Maker](https://free-cv-maker.web-free.site/) – Free browser-based CV and resume builder with PDF download and no sign-up.
 - [Aethel](https://aethel.pro/practice) – AI-powered interview practice for developers.
 - [CareerBldr](https://careerbldr.com/) – Resume and cover letter builder that tailors applications to job descriptions.
+- [OfferWoo](https://offerwoo.com/en/) – Resume- and JD-grounded EN/ZH interview prep & real-time assistant with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback (no OS exclusion); 30-min/14-day free trial, then one-time paid packs from US$39.99.
 - [Resume Builders](https://www.google.com/search?q=free+resume+builders) – Find tools for creating professional resumes.
 - [Interview Preparation](https://www.google.com/search?q=developer+interview+preparation) – Resources for preparing for technical interviews.
 - [Coding Challenges](https://www.google.com/search?q=programming+coding+challenges) – Find programming challenges to improve problem-solving skills.
