@@ -221,6 +221,7 @@ Perfect for:
 - [Memory Cloud](https://www.memcloud.app/) – Shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision, preference, or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are open source under Apache-2.0.
 - [MeetNewAI Coding Agent Benchmarks](https://meetnewai.com/models/coding-agents) – Compare coding agents by benchmark score, average cost per task, and completion time.
 - [RulesFile](https://rulesfile.com/) – Free browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules and Copilot instructions, with ready-made rules per tech stack and no sign-up.
+- [LLM Skill Factory](https://github.com/Mine-FNL/LLM-Skill-Factory-Tool) – MIT-licensed local studio and CLI that writes SKILL.md agent skills and measures whether each one beats the base model on a held-out prompt set.
 
 ## ⚙️ Developer Productivity & Utilities
 
