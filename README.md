@@ -136,6 +136,7 @@ Perfect for:
 - [WarpImage Image Warper](https://warpimage.com/image-warper) – Free browser-based WebGL image warper with 15 Photoshop-style warp presets (arc, arch, wave, fisheye, bulge), perspective tilt, and a draggable bicubic mesh. Runs locally with transparent PNG export.
 - [Z-AX Color Palette Generator](https://z-ax.com/hexcolor/color-palette-generator/) – Build a 5-color palette from one HEX with analogous, triadic, complementary or monochrome rules, lock colors and export CSS, Tailwind, JSON or SVG in the browser.
 - [SellVivid Amazon A+ Templates](https://sellvivid.com/templates/amazon-a-plus) – Free browser-based Amazon Basic A+ Content template library and builder with SP-API pixel dimensions, character limits, and layout compliance checks.
+- [TrueDraft CAD](https://www.truedraftcad.com/) – Open-source (GNU AGPL-3.0) browser 2D/3D architectural floor plan CAD studio with DXF import, 2 free AI sketch/PDF traces per 24 hours, live Three.js 3D walkthroughs, and material takeoffs — works without login.
 
 ---
 
