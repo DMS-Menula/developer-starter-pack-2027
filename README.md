@@ -221,6 +221,7 @@ Perfect for:
 - [Memory Cloud](https://www.memcloud.app/) – Shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision, preference, or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are open source under Apache-2.0.
 - [MeetNewAI Coding Agent Benchmarks](https://meetnewai.com/models/coding-agents) – Compare coding agents by benchmark score, average cost per task, and completion time.
 - [RulesFile](https://rulesfile.com/) – Free browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules and Copilot instructions, with ready-made rules per tech stack and no sign-up.
+- [Alook](https://alook.ai) – Open-source (Apache-2.0) multi-agent collaboration workspace for macOS, Windows, Linux, web, and mobile where developers and local coding agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared channels and threads while keeping code, toolchains, and existing CLI subscriptions local with zero token markup and local egress PII filtering. [GitHub (Apache-2.0)](https://github.com/alookai/alook).
 
 ## ⚙️ Developer Productivity & Utilities
 
