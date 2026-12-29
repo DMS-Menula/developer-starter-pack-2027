@@ -257,6 +257,7 @@ Perfect for:
 - [IsDownNow](https://isdownnow.com/) - Free, no-signup real-time website outage checker, uptime monitor, and public status directory. Checks whether major services and custom domains are down globally or just for you, with instant HTTP status and response-time diagnostics. 
 - [AI Token Cost Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) – Estimate a monthly API bill with separate rates for uncached input, cache reads, cache writes and output.
 - [MetricGuard](https://maffiay.github.io/metricguard/) – Open-source (MIT) zero-dependency observability FinOps cardinality linter and interactive browser playground with exact Prometheus `buckets + 2` monthly bill calculator across Datadog, AWS CloudWatch, and Grafana Cloud plus copy-paste `--guardrails` YAML.
+- [RowSlate](https://lukaslabs.top/rowslate) – Local-first VS Code & Cursor data workbench (plus zero-upload browser Parquet viewer and Excel/CSV/Parquet visual diff tools) that opens 250 MB+ SQLite (`state.vscdb`), Parquet, CSV, JSONL, and Excel files via a 4 KB `wa-sqlite` disk VFS with primary-key Visual Git Diff; free tier requires no account or cloud upload.
 
 ---
 
