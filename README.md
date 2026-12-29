@@ -176,6 +176,7 @@ Perfect for:
 - [CineShot Studio](https://jungal.live/studio/) – Open-source Screen Studio alternative for Windows and browser: record your screen or drop any OBS MP4 to add damped spring auto-zoom (with 1-click local motion hotspot scanning), 320-bin audio waveforms, 48kHz AAC sync, and zero-upload WebCodecs H.264 MP4 export (free 720p no sign-up, optional $19 one-time Pro). [GitHub (MIT)](https://github.com/ylty1516/cineshot-studio).
 - [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-signup browser beatmaker and 8-track WebAudio groovebox running locally with no uploads, paired with 5 permanently free Win64/macOS VST3/AU audio plugins ($0), an MIT Homebrew Cask tap, optional $5/$15 indie lifetime suites, and published SHA-256 checksums.
 - [AIVD.ai](https://aivd.ai/) – Multi-model AI video generator (Seedance, Kling, Veo, Sora) with transparent pay-as-you-go credit packs, 4 free no-signup browser creator tools ([Video Cost Calculator](https://aivd.ai/video-cost-calculator), frame extractor, video/image-to-prompt), and a keyless read-only [remote MCP server](https://aivd.ai/api/mcp).
+- [TranscriptFetch](https://transcriptfetch.com/) – API that turns YouTube, TikTok and Instagram links into timestamped transcripts, with Python and Node SDKs and a remote MCP server; 50 free credits at sign-up without a card, then paid plans from $5/month ([docs](https://transcriptfetch.com/docs)).
 
 ---
 
