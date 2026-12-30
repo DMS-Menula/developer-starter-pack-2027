@@ -221,6 +221,7 @@ Perfect for:
 - [Memory Cloud](https://www.memcloud.app/) – Shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision, preference, or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are open source under Apache-2.0.
 - [MeetNewAI Coding Agent Benchmarks](https://meetnewai.com/models/coding-agents) – Compare coding agents by benchmark score, average cost per task, and completion time.
 - [RulesFile](https://rulesfile.com/) – Free browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules and Copilot instructions, with ready-made rules per tech stack and no sign-up.
+- [Fruit AI Relay](https://www.cscxigua.com/) – OpenAI- and Anthropic-compatible AI API relay: a pool of free models usable at zero balance (site-wide shared daily allowance, per-model limits listed in its docs) plus paid models billed per use from a prepaid USD balance.
 
 ## ⚙️ Developer Productivity & Utilities
 
