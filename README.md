@@ -257,6 +257,7 @@ Perfect for:
 - [IsDownNow](https://isdownnow.com/) - Free, no-signup real-time website outage checker, uptime monitor, and public status directory. Checks whether major services and custom domains are down globally or just for you, with instant HTTP status and response-time diagnostics. 
 - [AI Token Cost Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) – Estimate a monthly API bill with separate rates for uncached input, cache reads, cache writes and output.
 - [MetricGuard](https://maffiay.github.io/metricguard/) – Open-source (MIT) zero-dependency observability FinOps cardinality linter and interactive browser playground with exact Prometheus `buckets + 2` monthly bill calculator across Datadog, AWS CloudWatch, and Grafana Cloud plus copy-paste `--guardrails` YAML.
+- [VoxtMini](https://actnow.dev/voxtmini) – Free, open-source Mac dictation app for speaking prompts, comments and messages into any app; it runs on local models by default and works in English, Chinese and Japanese.
 
 ---
 
