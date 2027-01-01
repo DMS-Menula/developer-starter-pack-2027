@@ -380,6 +380,7 @@ Tip: Follow step-by-step, don't rush 🚶‍♂️
 - [JobEmerge](https://www.jobemerge.work/) – Job-fit analysis, multilingual resume translation, and Markdown resume editing.
 - [ResumeInvited](https://resumeinvited.com/) – Browser-based resume builder with PDF and Word export.
 - [CookLLM](https://cookllm.com/en/jobs/match) – Discover AI-related jobs and compare opportunities with your resume.
+- [FreshRemoteRoles](https://freshremoteroles.com/remote-engineering-jobs) - Fully remote engineering jobs checked before listing, straight from company career pages.
 - [Free CV Maker](https://free-cv-maker.web-free.site/) – Free browser-based CV and resume builder with PDF download and no sign-up.
 - [Aethel](https://aethel.pro/practice) – AI-powered interview practice for developers.
 - [CareerBldr](https://careerbldr.com/) – Resume and cover letter builder that tailors applications to job descriptions.
