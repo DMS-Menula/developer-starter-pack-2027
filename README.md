@@ -256,6 +256,7 @@ Perfect for:
 - [PDFFields JWT Decoder](https://www.pdffields.com/jwt-decoder) - Free browser-local JWT decoder, JSON formatter, regex tester, and PDF-to-Excel utilities with 0 KB uploaded and zero signup.
 - [IsDownNow](https://isdownnow.com/) - Free, no-signup real-time website outage checker, uptime monitor, and public status directory. Checks whether major services and custom domains are down globally or just for you, with instant HTTP status and response-time diagnostics. 
 - [AI Token Cost Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) – Estimate a monthly API bill with separate rates for uncached input, cache reads, cache writes and output.
+- [DinGo AI Coding Cost Calculator](https://cedar15243.github.io/dingo-for-codex/en/budget/) – Compare API costs with a coding subscription plus overages using completed tasks and retries. Runs in the browser without an account.
 - [MetricGuard](https://maffiay.github.io/metricguard/) – Open-source (MIT) zero-dependency observability FinOps cardinality linter and interactive browser playground with exact Prometheus `buckets + 2` monthly bill calculator across Datadog, AWS CloudWatch, and Grafana Cloud plus copy-paste `--guardrails` YAML.
 
 ---
