@@ -56,8 +56,10 @@ Perfect for:
 - [Portless](https://port1355.dev/) – Give local development servers stable, named URLs instead of remembering port numbers.
 - [KlinSQL](https://s9ss.github.io/klinsql-releases/) – Free Windows SQL workbench for PostgreSQL, MySQL and SQLite.
 - [NoSignups](https://nosignups.net/) – Discover browser-based tools that can be used without creating accounts.
-- [Amazon VAT & Settlement Auditor](https://amazon-vat.metamirror.club/) – Local-first Chrome extension ([Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg)) and [zero-dependency Python 3 audit CLIs](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4) (61 official release assets) for reconciling Amazon EU/UK VAT, Art. 141 triangular trade, Pan-EU/CEE FBA stock transfers, OSS/IOSS, and settlement reports locally.
-- [Coupang VAT & Settlement Reconciler](https://coupang.metamirror.club/) – Local-first Chrome extension ([Chrome Web Store](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb)) and [zero-dependency Python 3 audit CLIs](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2) (61 official release assets) for reconciling Coupang KR Wing settlements, zero-rate FX benchmarks (Art. 51), bad-debt VAT credits (Art. 45), and Korean HomeTax VAT filings locally.
+- [Amazon VAT & Settlement Auditor](https://amazon-vat.metamirror.club/) – Local-first Chrome extension ([Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg))
+- [Coupang VAT & Settlement Reconciler](https://coupang.metamirror.club/) – Local-first Chrome extension ([Chrome Web Store](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb))
+- [zero-dependency Python 3 audit CLIs](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2) - (61 official release assets) for reconciling Coupang KR Wing settlements, zero-rate FX benchmarks (Art. 51), bad-debt VAT credits (Art. 45), and Korean HomeTax VAT filings locally.
+- [devzone.tools UI](https://devzone.tools/ui) - 3D UI components for React
 
 ---
 
@@ -233,6 +235,7 @@ Perfect for:
 - [Fruit AI Relay](https://www.cscxigua.com/) – OpenAI- and Anthropic-compatible AI API relay: a pool of free models usable at zero balance (site-wide shared daily allowance, per-model limits listed in its docs) plus paid models billed per use from a prepaid USD balance.
 - [DESIGN:OS CLI](https://github.com/jangtrinh/design-os) – Free local CLI that collects a project's design tokens and components so coding agents build interfaces using the project's existing design system.
 - [Alook](https://alook.ai) – Open-source (Apache-2.0) multi-agent collaboration workspace for macOS, Windows, Linux, web, and mobile where developers and local coding agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared channels and threads while keeping code, toolchains, and existing CLI subscriptions local with zero token markup and local egress PII filtering. [GitHub (Apache-2.0)](https://github.com/alookai/alook).
+- [Altworthy MCP](https://altworthy.com/agents) - Everything here, for your agent. One MCP server with every product, company, owner, source and date. Reading is free and needs no account. To add something, you sign in once.
 
 ## ⚙️ Developer Productivity & Utilities
 
