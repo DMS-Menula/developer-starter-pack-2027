@@ -236,6 +236,7 @@ Perfect for:
 - [DESIGN:OS CLI](https://github.com/jangtrinh/design-os) – Free local CLI that collects a project's design tokens and components so coding agents build interfaces using the project's existing design system.
 - [Alook](https://alook.ai) – Open-source (Apache-2.0) multi-agent collaboration workspace for macOS, Windows, Linux, web, and mobile where developers and local coding agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared channels and threads while keeping code, toolchains, and existing CLI subscriptions local with zero token markup and local egress PII filtering. [GitHub (Apache-2.0)](https://github.com/alookai/alook).
 - [Altworthy MCP](https://altworthy.com/agents) - Everything here, for your agent. One MCP server with every product, company, owner, source and date. Reading is free and needs no account. To add something, you sign in once.
+- [58q8](https://58q8.com/scenes) - An AI tool discovery platform organized around real-world work scenes, featuring 1,294 tools across 24 scene packs to help developers find tools for specific workflows. Includes a [China-direct directory](https://58q8.com/cn-direct) with verified availability information.
 
 ## ⚙️ Developer Productivity & Utilities
 
