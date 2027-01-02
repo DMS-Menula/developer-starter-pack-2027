@@ -280,6 +280,7 @@ Perfect for:
 - [RowSlate](https://lukaslabs.top/rowslate) – Local-first VS Code & Cursor data workbench (plus zero-upload browser Parquet viewer and Excel/CSV/Parquet visual diff tools) that opens 250 MB+ SQLite (`state.vscdb`), Parquet, CSV, JSONL, and Excel files via a 4 KB `wa-sqlite` disk VFS with primary-key Visual Git Diff; free tier requires no account or cloud upload.
 - [Zipline](https://zipline.fast/) – Runs the Linux jobs of GitHub Actions workflows on hosted machines when you change the `runs-on` line; 12,000 vCPU-minutes free every month.
 - [FineDot](https://finedot.app/) – Native Apple Silicon Mac-to-Mac remote desktop (macOS 15+) with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, selectable native IME, and direct end-to-end encrypted LAN/Tailscale sessions with no cloud relay (unlimited free hosts, 14 active-day trial, one-time $24/$59 license).
+- [Jarbird OpenRouter Bill Diff](https://jarbird.com/bill-diff/) - Free, 100% client-side OpenRouter Activity CSV bill auditor running locally in browser memory with no signup or server upload, showing live per-model spreads, 5.5% top-up fee drag, and prompt-cache break-even math.
 
 ---
 
