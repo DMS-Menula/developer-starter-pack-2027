@@ -136,6 +136,7 @@ Perfect for:
 - [WarpImage Image Warper](https://warpimage.com/image-warper) – Free browser-based WebGL image warper with 15 Photoshop-style warp presets (arc, arch, wave, fisheye, bulge), perspective tilt, and a draggable bicubic mesh. Runs locally with transparent PNG export.
 - [Z-AX Color Palette Generator](https://z-ax.com/hexcolor/color-palette-generator/) – Build a 5-color palette from one HEX with analogous, triadic, complementary or monochrome rules, lock colors and export CSS, Tailwind, JSON or SVG in the browser.
 - [SellVivid Amazon A+ Templates](https://sellvivid.com/templates/amazon-a-plus) – Free browser-based Amazon Basic A+ Content template library and builder with SP-API pixel dimensions, character limits, and layout compliance checks.
+- [TrueDraft CAD](https://www.truedraftcad.com/) – Open-source (GNU AGPL-3.0) browser 2D/3D architectural floor plan CAD studio with DXF import, 2 free AI sketch/PDF traces per 24 hours, live Three.js 3D walkthroughs, and material takeoffs — works without login.
 
 ---
 
@@ -221,6 +222,7 @@ Perfect for:
 - [Memory Cloud](https://www.memcloud.app/) – Shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision, preference, or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are open source under Apache-2.0.
 - [MeetNewAI Coding Agent Benchmarks](https://meetnewai.com/models/coding-agents) – Compare coding agents by benchmark score, average cost per task, and completion time.
 - [RulesFile](https://rulesfile.com/) – Free browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules and Copilot instructions, with ready-made rules per tech stack and no sign-up.
+- [Alook](https://alook.ai) – Open-source (Apache-2.0) multi-agent collaboration workspace for macOS, Windows, Linux, web, and mobile where developers and local coding agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared channels and threads while keeping code, toolchains, and existing CLI subscriptions local with zero token markup and local egress PII filtering. [GitHub (Apache-2.0)](https://github.com/alookai/alook).
 
 ## ⚙️ Developer Productivity & Utilities
 
@@ -258,6 +260,7 @@ Perfect for:
 - [AI Token Cost Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) – Estimate a monthly API bill with separate rates for uncached input, cache reads, cache writes and output.
 - [MetricGuard](https://maffiay.github.io/metricguard/) – Open-source (MIT) zero-dependency observability FinOps cardinality linter and interactive browser playground with exact Prometheus `buckets + 2` monthly bill calculator across Datadog, AWS CloudWatch, and Grafana Cloud plus copy-paste `--guardrails` YAML.
 - [RowSlate](https://lukaslabs.top/rowslate) – Local-first VS Code & Cursor data workbench (plus zero-upload browser Parquet viewer and Excel/CSV/Parquet visual diff tools) that opens 250 MB+ SQLite (`state.vscdb`), Parquet, CSV, JSONL, and Excel files via a 4 KB `wa-sqlite` disk VFS with primary-key Visual Git Diff; free tier requires no account or cloud upload.
+- [Zipline](https://zipline.fast/) – Runs the Linux jobs of GitHub Actions workflows on hosted machines when you change the `runs-on` line; 12,000 vCPU-minutes free every month.
 
 ---
 
@@ -306,6 +309,7 @@ Perfect for:
 - [CTFlearn](https://ctflearn.com/) – Learn cybersecurity concepts through capture-the-flag challenges.
 - [AIDAN](https://aidan.agentcat.app/?lang=en) – Free AI practice, course books, and a 30-question level check across 15 practical tracks covering prompt design, workflow automation, and agent operations.
 - [BlenderAPI 3D & Render Glossary](https://blenderapi.com/render-glossary) - Free reference for 3D graphics and rendering (path tracing, BVH, PBR shading, color management, 3D file formats) with in-browser labs such as a normal map generator, a Kelvin color temperature chart, and a BVH traversal visualizer. No signup.
+- [PacketSpan](https://packetspan.com/) – Learn how networks really work: a free CCNA course with 49 lessons and 58 hands-on labs in a browser network simulator. Connect routers, switches and PCs, type Cisco-style commands, and follow every packet step by step. Nothing to install.
 
 ---
 
@@ -386,6 +390,7 @@ Tip: Follow step-by-step, don't rush 🚶‍♂️
 - [CareerBldr](https://careerbldr.com/) – Resume and cover letter builder that tailors applications to job descriptions.
 - [OfferWoo](https://offerwoo.com/en/) – Resume- and JD-grounded EN/ZH interview prep & real-time assistant with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback (no OS exclusion); 30-min/14-day free trial, then one-time paid packs from US$39.99.
 - [Otto Sensei](https://www.ottosensei.com/resume-checker) – Free ATS resume check: shows the text hiring software reads from a PDF or Word file, no sign-up.
+- [Jobs Every Hour Resume Builder](https://jobseveryhour.com/resume/) – Free browser-based resume builder with PDF and Word export and no sign-up.
 - [Resume Builders](https://www.google.com/search?q=free+resume+builders) – Find tools for creating professional resumes.
 - [Interview Preparation](https://www.google.com/search?q=developer+interview+preparation) – Resources for preparing for technical interviews.
 - [Coding Challenges](https://www.google.com/search?q=programming+coding+challenges) – Find programming challenges to improve problem-solving skills.
